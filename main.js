@@ -167,7 +167,7 @@ document.addEventListener('DOMContentLoaded', () => {
       '@context': 'https://schema.org',
       '@type': 'Person',
       name: 'Rudra Sarker',
-      url: 'https://rudra496.github.io/site/',
+      url: 'https://rudrasarker.is-a.dev/site/',
       sameAs: [
         'https://github.com/rudra496',
         'https://www.linkedin.com/in/rudra-sarker-573b15296',

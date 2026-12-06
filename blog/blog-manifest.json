@@ -1,6 +1,6 @@
 {
-  "count": 34,
-  "lastSync": "2026-10-30T08:17:16Z",
+  "count": 35,
+  "lastSync": "2026-12-06T20:50:00Z",
   "articles": [
     {
       "id": "ethnoveterinary",
@@ -273,6 +273,14 @@
       "date": "Oct 30, 2026",
       "cat": "assistive",
       "badge": "Google Cloud · Meet the Builders"
+    },
+    {
+      "id": "siif-2026-aquatrap-ai",
+      "title": "SIIF 2026 Bronze Medal: Leading AquaTrap-AI to 3rd Place in Seoul",
+      "file": "siif-2026-aquatrap-ai-bronze-medal-seoul-rudra-sarker.html",
+      "date": "Dec 6, 2026",
+      "cat": "media",
+      "badge": "International Bronze · SIIF 2026 Seoul"
     }
   ]
 }

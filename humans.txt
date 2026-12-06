@@ -6,7 +6,7 @@ Contact: rudrasarker130@gmail.com
 
 /* SITE */
 Site: Personal portfolio — Industrial Engineer | Robotics Enthusiast | Full-Stack Developer
-URL: https://rudra496.github.io/site/
+URL: https://rudrasarker.is-a.dev/site/
 Technology: HTML, CSS, JavaScript, Three.js
 Hosting: GitHub Pages
 

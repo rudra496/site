@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Rudra Sarker — AI, Robotics &amp; Research Portfolio (site)</title>
+    <link>https://rudrasarker.is-a.dev/site/</link>
+    <atom:link href="https://rudrasarker.is-a.dev/site/feed.xml" rel="self" type="application/rss+xml" />
+    <description>SIIF 2026 Bronze Prize Winner, Elsevier Q1 Researcher, AI &amp; Robotics Engineer at SUST.</description>
+    <language>en-us</language>
+    <lastBuildDate>Sun, 06 Dec 2026 20:50:00 +0600</lastBuildDate>
+    <item>
+      <title>SIIF 2026 Bronze Medal: Rudra Sarker Leads AquaTrap-AI to 3rd Place in Seoul</title>
+      <link>https://rudrasarker.is-a.dev/site/blog/siif-2026-aquatrap-ai-bronze-medal-seoul-rudra-sarker.html</link>
+      <guid isPermaLink="true">https://rudrasarker.is-a.dev/site/blog/siif-2026-aquatrap-ai-bronze-medal-seoul-rudra-sarker.html</guid>
+      <pubDate>Sun, 06 Dec 2026 20:45:00 +0600</pubDate>
+      <description>Rudra Sarker (SUST IPE) served as Project Lead of AquaTrap-AI with Team Innovate Bangladesh, winning Bronze (3rd of 535 teams across 35 countries) at the Seoul International Invention Fair (SIIF) 2026, COEX Hall C, Seoul (KIPA Cert #20261343).</description>
+    </item>
+    <item>
+      <title>Media Coverage &amp; Achievements: SIIF 2026 Seoul, SignTalk &amp; National Press</title>
+      <link>https://rudrasarker.is-a.dev/site/blog/media-coverage-achievements-rudra-sarker.html</link>
+      <guid isPermaLink="true">https://rudrasarker.is-a.dev/site/blog/media-coverage-achievements-rudra-sarker.html</guid>
+      <pubDate>Sun, 06 Dec 2026 20:00:00 +0600</pubDate>
+      <description>Verified media archive covering SIIF 2026 Bronze Medal in Seoul and Team SignTalk across Prothom Alo, BSS News, JagoNews24, The Daily Campus, RTV Online, The Daily Star, UNB, and institutional platforms.</description>
+    </item>
+    <item>
+      <title>Ethnoveterinary Herbal Practices in Commercial Poultry (Elsevier Q1)</title>
+      <link>https://rudrasarker.is-a.dev/site/blog/ethnoveterinary-herbal-practices-poultry-journal-of-ethnopharmacology.html</link>
+      <guid isPermaLink="true">https://rudrasarker.is-a.dev/site/blog/ethnoveterinary-herbal-practices-poultry-journal-of-ethnopharmacology.html</guid>
+      <pubDate>Mon, 24 Aug 2026 12:00:00 +0600</pubDate>
+      <description>Peer-reviewed Q1 research published in Elsevier's Journal of Ethnopharmacology (Vol. 373, Art. 122316) covering 795 farms across 35 districts of Bangladesh.</description>
+    </item>
+    <item>
+      <title>Nosian Magazine Interview: Z.ai Global Ambassador Rudra Sarker</title>
+      <link>https://rudrasarker.is-a.dev/site/blog/nosian-magazine-talks-to-zai-ambassador-rudra-sarker.html</link>
+      <guid isPermaLink="true">https://rudrasarker.is-a.dev/site/blog/nosian-magazine-talks-to-zai-ambassador-rudra-sarker.html</guid>
+      <pubDate>Wed, 22 Jul 2026 12:00:00 +0600</pubDate>
+      <description>Feature interview in Nosian Magazine on Z.ai ambassadorship, open-weights GLM models, SightlineAI, MindWell, and SUST hackathons.</description>
+    </item>
+    <item>
+      <title>How to Become an AI Engineer in 2026: The Verified Roadmap from 1,484 Job Posts</title>
+      <link>https://rudrasarker.is-a.dev/site/blog/how-to-become-ai-engineer-roadmap-job-market-data.html</link>
+      <guid isPermaLink="true">https://rudrasarker.is-a.dev/site/blog/how-to-become-ai-engineer-roadmap-job-market-data.html</guid>
+      <pubDate>Fri, 30 Oct 2026 12:00:00 +0600</pubDate>
+      <description>Empirical analysis of 1,484 live AI Engineer job postings across OpenAI, Anthropic, Databricks, Sierra, and Notion.</description>
+    </item>
+  </channel>
+</rss>
