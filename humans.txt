@@ -1,17 +1,17 @@
 /* TEAM */
 Developer: Rudra Sarker
+Site: https://rudrasarker.is-a.dev/site/
 GitHub: https://github.com/rudra496
-LinkedIn: https://www.linkedin.com/in/rudra-sarker-573b15296
+LinkedIn: https://www.linkedin.com/in/rudrasarker
+ORCID: https://orcid.org/0009-0001-4545-0932
+Wikidata: https://www.wikidata.org/wiki/Q141222663
 Contact: rudrasarker130@gmail.com
 
 /* SITE */
-Site: Personal portfolio — Industrial Engineer | Robotics Enthusiast | Full-Stack Developer
+Title: Rudra Sarker Portfolio — SIIF 2026 Bronze Prize Lead, AI & Robotics Researcher
 URL: https://rudrasarker.is-a.dev/site/
-Technology: HTML, CSS, JavaScript, Three.js
+Language: English / Bengali
 Hosting: GitHub Pages
 
-/* THANKS */
-Thanks: Visitors, collaborators, and the open-source community.
-
 /* LAST UPDATE */
-2025-10-31
+2026-12-06
