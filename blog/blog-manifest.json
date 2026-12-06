@@ -1,30 +1,31 @@
 {
   "count": 35,
-  "lastSync": "2026-12-06T20:50:00Z",
+  "lastSync": "2026-12-06T21:15:00Z",
   "articles": [
     {
-      "id": "ethnoveterinary",
-      "title": "Ethnoveterinary Herbal Practices in Commercial Poultry: Our Q1 Study in the Journal of Ethnopharmacology",
-      "file": "ethnoveterinary-herbal-practices-poultry-journal-of-ethnopharmacology.html",
-      "date": "Aug 24, 2026",
-      "cat": "peer-reviewed",
-      "badge": "Q1 Journal · Elsevier"
+      "id": "siif-2026-aquatrap-ai",
+      "title": "SIIF 2026 Bronze Prize: Leading AquaTrap-AI in Seoul",
+      "file": "siif-2026-aquatrap-ai-bronze-medal-seoul-rudra-sarker.html",
+      "date": "Dec 6, 2026",
+      "cat": "media",
+      "badge": "International Bronze · SIIF 2026 Seoul",
+      "excerpt": "Rudra Sarker (SUST IPE) served as Project Lead of AquaTrap-AI with Team Innovate Bangladesh, earning a Bronze Prize (3rd prize category) among 535 inventions from 35 countries at SIIF 2026 in Seoul (KIPA Cert #20261343)."
     },
     {
-      "id": "omnicopter",
-      "title": "Omnicopter: Distilling Energy-Aware UAV Control into a Real-Time Oracle",
-      "file": "omnicopter-energy-aware-uav-control.html",
-      "date": "May 9, 2026",
-      "cat": "peer-reviewed",
-      "badge": "Research Study · Robotics & RL"
+      "id": "how-to-become-ai-engineer-road",
+      "title": "How to Become an AI Engineer in 2026: The Verified Roadmap from 1,484 Job Posts",
+      "file": "how-to-become-ai-engineer-roadmap-job-market-data.html",
+      "date": "October 30, 2026",
+      "cat": "tools",
+      "badge": "Career Engineering · Industry Data"
     },
     {
-      "id": "stroke-rehab",
-      "title": "Stroke Rehabilitation Activity Classification with Random Forest and LSTM",
-      "file": "stroke-rehabilitation-activity-classification.html",
-      "date": "May 9, 2026",
-      "cat": "peer-reviewed",
-      "badge": "Research Study · Healthcare ML"
+      "id": "sightlineai-gemini-accessibili",
+      "title": "SightlineAI: Helping Blind People Navigate the World with Google Gemini",
+      "file": "sightlineai-gemini-accessibility-meet-the-builders.html",
+      "date": "Oct 30, 2026",
+      "cat": "assistive",
+      "badge": "Google Cloud · Meet the Builders"
     },
     {
       "id": "zenodo-portfolio",
@@ -43,36 +44,36 @@
       "badge": "DOI: 10.5281/zenodo.22118810"
     },
     {
-      "id": "worldsim-ai",
-      "title": "WorldSim AI: Building a Full Digital Twin Simulation Platform from Scratch",
-      "file": "worldsim-ai-digital-twin-simulation-platform.html",
-      "date": "Mar 31, 2026",
-      "cat": "zenodo",
-      "badge": "DOI: 10.5281/zenodo.22118796"
+      "id": "ethnoveterinary",
+      "title": "Ethnoveterinary Herbal Practices in Commercial Poultry: Our Q1 Study in the Journal of Ethnopharmacology",
+      "file": "ethnoveterinary-herbal-practices-poultry-journal-of-ethnopharmacology.html",
+      "date": "Aug 24, 2026",
+      "cat": "peer-reviewed",
+      "badge": "Q1 Journal · Elsevier"
     },
     {
-      "id": "nexus-agent",
-      "title": "NexusAgent: The Zero-Config, Self-Evolving Local AI Agent Framework",
-      "file": "nexus-agent-self-evolving-local-ai-framework.html",
-      "date": "Apr 18, 2026",
-      "cat": "zenodo",
-      "badge": "DOI: 10.5281/zenodo.22118830"
+      "id": "nosian-interview",
+      "title": "Nosian Talks to a Z.ai Ambassador: How Frontier AI Models Are Winning Developers in the Global South",
+      "file": "nosian-magazine-talks-to-zai-ambassador-rudra-sarker.html",
+      "date": "Jul 22, 2026",
+      "cat": "media",
+      "badge": "International Press · Spotlight"
     },
     {
-      "id": "ai-code-trust",
-      "title": "AI Code Trust Validator: Security & Hallucination Auditing for AI-Generated Code",
-      "file": "ai-code-trust-validator-security-tool.html",
-      "date": "Apr 18, 2026",
-      "cat": "zenodo",
-      "badge": "DOI: 10.5281/zenodo.22118819"
+      "id": "omnicopter",
+      "title": "Omnicopter: Distilling Energy-Aware UAV Control into a Real-Time Oracle",
+      "file": "omnicopter-energy-aware-uav-control.html",
+      "date": "May 9, 2026",
+      "cat": "peer-reviewed",
+      "badge": "Research Study · Robotics & RL"
     },
     {
-      "id": "devroadmaps",
-      "title": "DevRoadmaps: Free Open-Source Developer Roadmaps with 20 Career Paths",
-      "file": "devroadmaps-free-developer-roadmaps.html",
-      "date": "Apr 18, 2026",
-      "cat": "zenodo",
-      "badge": "DOI: 10.5281/zenodo.22118838"
+      "id": "stroke-rehab",
+      "title": "Stroke Rehabilitation Activity Classification with Random Forest and LSTM",
+      "file": "stroke-rehabilitation-activity-classification.html",
+      "date": "May 9, 2026",
+      "cat": "peer-reviewed",
+      "badge": "Research Study · Healthcare ML"
     },
     {
       "id": "stealthhumanizer",
@@ -81,70 +82,6 @@
       "date": "May 9, 2026",
       "cat": "zenodo",
       "badge": "DOI: 10.5281/zenodo.22118705"
-    },
-    {
-      "id": "mindwell",
-      "title": "MindWell: Building an Open-Source, Privacy-First Mental Health Platform",
-      "file": "mindwell-mental-health-platform.html",
-      "date": "Mar 20, 2026",
-      "cat": "zenodo",
-      "badge": "DOI: 10.5281/zenodo.22118681"
-    },
-    {
-      "id": "mindwell-update",
-      "title": "MindWell: Scaling Open-Source Mental Health Architecture & Global Access",
-      "file": "mindwell-open-source-mental-health-platform-update.html",
-      "date": "Apr 18, 2026",
-      "cat": "zenodo",
-      "badge": "Open Source Update · Health Tech"
-    },
-    {
-      "id": "edgebrain",
-      "title": "EdgeBrain: Free Open-Source AI-Powered Edge Intelligence Platform",
-      "file": "edgebrain-ai-edge-intelligence-platform.html",
-      "date": "Mar 31, 2026",
-      "cat": "zenodo",
-      "badge": "DOI: 10.5281/zenodo.22118683"
-    },
-    {
-      "id": "sciencelab3d-experiments",
-      "title": "ScienceLab 3D: 40+ Interactive Science Experiments with Next.js 15 & React Three Fiber",
-      "file": "sciencelab3d-nextjs-interactive-3d-science-experiments.html",
-      "date": "Mar 23, 2026",
-      "cat": "zenodo",
-      "badge": "DOI: 10.5281/zenodo.22118690"
-    },
-    {
-      "id": "sightlineai",
-      "title": "SightlineAI: Building AI-Powered Assistive Eyewear for the Visually Impaired",
-      "file": "sightlineai-assistive-eyewear-visually-impaired.html",
-      "date": "Mar 20, 2026",
-      "cat": "zenodo",
-      "badge": "DOI: 10.5281/zenodo.22118700"
-    },
-    {
-      "id": "signtalk",
-      "title": "Team SignTalk: Translating Sign Language to Speech with a Smart Glove",
-      "file": "sign-talk-smart-glove-sign-language-translation.html",
-      "date": "Mar 20, 2026",
-      "cat": "assistive",
-      "badge": "Assistive Tech · Award Winner"
-    },
-    {
-      "id": "sciencelab-stem",
-      "title": "3D Science Lab: Building an Interactive STEM Education Platform",
-      "file": "3d-science-lab-interactive-stem-education.html",
-      "date": "Mar 20, 2026",
-      "cat": "assistive",
-      "badge": "STEM Pedagogy · WebGL"
-    },
-    {
-      "id": "pid-controllers",
-      "title": "The Unsung Hero of Automation: Why PID Controllers Are the 'Magic' Inside Every Robot",
-      "file": "pid-controllers-robotics-magic.html",
-      "date": "Mar 20, 2026",
-      "cat": "assistive",
-      "badge": "Control Systems · Robotics"
     },
     {
       "id": "sign-dataset-hub",
@@ -203,6 +140,54 @@
       "badge": "Portfolio · Open Source"
     },
     {
+      "id": "nexus-agent",
+      "title": "NexusAgent: The Zero-Config, Self-Evolving Local AI Agent Framework",
+      "file": "nexus-agent-self-evolving-local-ai-framework.html",
+      "date": "Apr 18, 2026",
+      "cat": "zenodo",
+      "badge": "DOI: 10.5281/zenodo.22118830"
+    },
+    {
+      "id": "ai-code-trust",
+      "title": "AI Code Trust Validator: Security & Hallucination Auditing for AI-Generated Code",
+      "file": "ai-code-trust-validator-security-tool.html",
+      "date": "Apr 18, 2026",
+      "cat": "zenodo",
+      "badge": "DOI: 10.5281/zenodo.22118819"
+    },
+    {
+      "id": "devroadmaps",
+      "title": "DevRoadmaps: Free Open-Source Developer Roadmaps with 20 Career Paths",
+      "file": "devroadmaps-free-developer-roadmaps.html",
+      "date": "Apr 18, 2026",
+      "cat": "zenodo",
+      "badge": "DOI: 10.5281/zenodo.22118838"
+    },
+    {
+      "id": "mindwell-update",
+      "title": "MindWell: Scaling Open-Source Mental Health Architecture & Global Access",
+      "file": "mindwell-open-source-mental-health-platform-update.html",
+      "date": "Apr 18, 2026",
+      "cat": "zenodo",
+      "badge": "Open Source Update · Health Tech"
+    },
+    {
+      "id": "worldsim-ai",
+      "title": "WorldSim AI: Building a Full Digital Twin Simulation Platform from Scratch",
+      "file": "worldsim-ai-digital-twin-simulation-platform.html",
+      "date": "Mar 31, 2026",
+      "cat": "zenodo",
+      "badge": "DOI: 10.5281/zenodo.22118796"
+    },
+    {
+      "id": "edgebrain",
+      "title": "EdgeBrain: Free Open-Source AI-Powered Edge Intelligence Platform",
+      "file": "edgebrain-ai-edge-intelligence-platform.html",
+      "date": "Mar 31, 2026",
+      "cat": "zenodo",
+      "badge": "DOI: 10.5281/zenodo.22118683"
+    },
+    {
       "id": "glm5-review",
       "title": "GLM-5 Turbo Coding Plan Review: Evaluating Next-Gen Code Synthesis in 2026",
       "file": "glm-5-turbo-coding-plan-review-2026.html",
@@ -217,6 +202,54 @@
       "date": "Mar 27, 2026",
       "cat": "tools",
       "badge": "AI Analysis · Code Generation"
+    },
+    {
+      "id": "sciencelab3d-experiments",
+      "title": "ScienceLab 3D: 40+ Interactive Science Experiments with Next.js 15 & React Three Fiber",
+      "file": "sciencelab3d-nextjs-interactive-3d-science-experiments.html",
+      "date": "Mar 23, 2026",
+      "cat": "zenodo",
+      "badge": "DOI: 10.5281/zenodo.22118690"
+    },
+    {
+      "id": "mindwell",
+      "title": "MindWell: Building an Open-Source, Privacy-First Mental Health Platform",
+      "file": "mindwell-mental-health-platform.html",
+      "date": "Mar 20, 2026",
+      "cat": "zenodo",
+      "badge": "DOI: 10.5281/zenodo.22118681"
+    },
+    {
+      "id": "sightlineai",
+      "title": "SightlineAI: Building AI-Powered Assistive Eyewear for the Visually Impaired",
+      "file": "sightlineai-assistive-eyewear-visually-impaired.html",
+      "date": "Mar 20, 2026",
+      "cat": "zenodo",
+      "badge": "DOI: 10.5281/zenodo.22118700"
+    },
+    {
+      "id": "signtalk",
+      "title": "Team SignTalk: Translating Sign Language to Speech with a Smart Glove",
+      "file": "sign-talk-smart-glove-sign-language-translation.html",
+      "date": "Mar 20, 2026",
+      "cat": "assistive",
+      "badge": "Assistive Tech · Award Winner"
+    },
+    {
+      "id": "sciencelab-stem",
+      "title": "3D Science Lab: Building an Interactive STEM Education Platform",
+      "file": "3d-science-lab-interactive-stem-education.html",
+      "date": "Mar 20, 2026",
+      "cat": "assistive",
+      "badge": "STEM Pedagogy · WebGL"
+    },
+    {
+      "id": "pid-controllers",
+      "title": "The Unsung Hero of Automation: Why PID Controllers Are the 'Magic' Inside Every Robot",
+      "file": "pid-controllers-robotics-magic.html",
+      "date": "Mar 20, 2026",
+      "cat": "assistive",
+      "badge": "Control Systems · Robotics"
     },
     {
       "id": "media-coverage",
@@ -249,38 +282,6 @@
       "date": "Mar 20, 2026",
       "cat": "media",
       "badge": "Retro Tech · Hardware Nostalgia"
-    },
-    {
-      "id": "nosian-interview",
-      "title": "Nosian Talks to a Z.ai Ambassador: How Frontier AI Models Are Winning Developers in the Global South",
-      "file": "nosian-magazine-talks-to-zai-ambassador-rudra-sarker.html",
-      "date": "Jul 22, 2026",
-      "cat": "media",
-      "badge": "International Press · Spotlight"
-    },
-    {
-      "id": "how-to-become-ai-engineer-road",
-      "title": "How to Become an AI Engineer in 2026: The Verified Roadmap from 1,484 Job Posts",
-      "file": "how-to-become-ai-engineer-roadmap-job-market-data.html",
-      "date": "October 30, 2026",
-      "cat": "tools",
-      "badge": "Career Engineering · Industry Data"
-    },
-    {
-      "id": "sightlineai-gemini-accessibili",
-      "title": "SightlineAI: Helping Blind People Navigate the World with Google Gemini",
-      "file": "sightlineai-gemini-accessibility-meet-the-builders.html",
-      "date": "Oct 30, 2026",
-      "cat": "assistive",
-      "badge": "Google Cloud · Meet the Builders"
-    },
-    {
-      "id": "siif-2026-aquatrap-ai",
-      "title": "SIIF 2026 Bronze Medal: Leading AquaTrap-AI to 3rd Place in Seoul",
-      "file": "siif-2026-aquatrap-ai-bronze-medal-seoul-rudra-sarker.html",
-      "date": "Dec 6, 2026",
-      "cat": "media",
-      "badge": "International Bronze · SIIF 2026 Seoul"
     }
   ]
 }
