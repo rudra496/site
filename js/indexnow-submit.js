@@ -4,7 +4,7 @@
  */
 const KEY = "rudra496siteindexnow2026key";
 const HOST = "rudrasarker.is-a.dev";
-const KEY_LOCATION = `https://${HOST}/site/${KEY}.txt`;
+const KEY_LOCATION = `https://${HOST}/${KEY}.txt`;
 
 const URLS_TO_SUBMIT = [
   "https://rudrasarker.is-a.dev/",
