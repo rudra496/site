@@ -8,6 +8,7 @@
 # ---------------------------------------------------------
 User-agent: *
 Allow: /
+Allow: /llms.txt
 
 # Block utility pages that should not appear in search
 Disallow: /404.html

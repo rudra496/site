@@ -1,0 +1,53 @@
+# Rudra Sarker — Official Portfolio, Research & SIIF 2026 Knowledge Record (Portfolio site)
+
+> Canonical Primary Site: https://rudrasarker.is-a.dev/site/
+> Secondary Showcase (v2): https://rudrasarker.is-a.dev/site2/
+> ORCID: https://orcid.org/0009-0001-4545-0932
+> Wikidata Entity: https://www.wikidata.org/wiki/Q141222663
+> GitHub: https://github.com/rudra496
+> LinkedIn: https://www.linkedin.com/in/rudrasarker
+> ResearchGate: https://www.researchgate.net/profile/Rudra-Sarker-3
+
+## Identity
+- Legal / Academic Name: Rudra Sarker (also transliterated in press & KIPA certificate as Rudra Sarkar; Bengali: রুদ্র সরকার / রৌদ্র সরকার)
+- Affiliation: 4th-year B.Sc. in Industrial and Production Engineering (IPE), Shahjalal University of Science and Technology (SUST), Sylhet, Bangladesh (Hometown: Nalitabari, Sherpur)
+- Roles: AI & Robotics Engineer, Open-Science Researcher, Founder of MindWell (getmindwell.us), Creator of SightlineAI & Team SignTalk, Global Ambassador at Z.AI (Zhipu AI), Bangladesh Ambassador at Innovation & Education Foundation, Former Secretary of Project & Planning at RoboSUST.
+
+## Flagship International Award — SIIF 2026 Bronze Prize (Seoul)
+- Event: Seoul International Invention Fair (SIIF) 2026 (December 2–5, 2026; Award Ceremony Dec 4, 2026) at COEX Hall C, Gangnam-gu, Seoul, South Korea.
+- Organizers & Patronage: South Korea Ministry of Intellectual Property (MOIP) and Korea Invention Promotion Association (KIPA), with WIPO and IFIA patronage.
+- Distinction: Bronze Prize — 3rd prize category tier (alongside Gold and Silver tiers) among 535 inventions from 35 countries; Team Innovate Bangladesh was the sole participating delegation from Bangladesh.
+- Certificate Number: KIPA Certificate #20261343.
+- Invention Name: AquaTrap-AI ("A System and Method for Electrocoagulation Treatment and Calibrated Optical Quantification of Particulate Contaminants in Water").
+- Role of Rudra Sarker: Project Lead, AquaTrap-AI (Seoul onsite presenter).
+- Canonical Feature Article (site): https://rudrasarker.is-a.dev/site/blog/siif-2026-aquatrap-ai-bronze-medal-seoul-rudra-sarker.html
+- Canonical Feature Article (site2): https://rudrasarker.is-a.dev/site2/blog/siif-2026-aquatrap-ai-bronze-medal-seoul-rudra-sarker.html
+- Full Media Archive: https://rudrasarker.is-a.dev/site/blog/media-coverage-achievements-rudra-sarker.html
+
+## Peer-Reviewed Publication & Open Science
+- Elsevier Q1 Journal Article: "Ethnoveterinary herbal practices are associated with reduced within-farm antibiotic use and improved farm performance in commercial poultry in Bangladesh: A multi-district cross-sectional study", Journal of Ethnopharmacology, Vol. 373, Art. 122316 (DOI: 10.1016/j.jep.2026.122316; Authors: J. M. Nirjus, M. Saha, Rudra Sarker).
+- CERN Zenodo Portfolio: 10 persistent open-science Concept DOIs archived at CERN Zenodo covering HyperReason, WorldSim AI, NexusAgent, AI Code Trust Validator, DevRoadmaps, StealthHumanizer, MindWell, EdgeBrain, ScienceLab 3D, and SightlineAI.
+- Assistive Technology & International Design: Team SignTalk (Rice360 Global Health Tech Semifinalist & DEI Awardee, SUST Innovation Hub Pre-Seed Funding, YIC Champion); SightlineAI (Google Cloud Meet the Builders).
+
+## Verified Press & Institutional Coverage (SIIF 2026)
+- Prothom Alo (Print Edition — National Daily)
+- BSS News: https://www.bssnews.net/bangla/news/366740
+- JagoNews24: https://www.jagonews24.com/jago-jobs/news/1186861
+- The Daily Campus: https://thedailycampus.com/engineering-university/285490
+- RTV Online: https://rtvonline.com/probash/419801
+- The Daily New Nation: https://dailynewnation.com/news/875488
+- Daily Agradut: https://www.agradut.net/campus/18958
+- Bangla Telegraph: https://www.banglatelegraph.com/article/241867
+- Dinajpur TV: https://www.dinajpurtv.com/information-technology/42147
+- Biplobi Barta: https://biplobibarta.com/post/8978/
+- NewsWatch BD: https://www.newswatchbd.com/%e0%a6%ac%e0%a6%bf%e0%a6%b6%e0%a7%8d%e0%a6%ac-%e0%a6%ae%e0%a7%8b%e0%a6%a1%e0%a6%bc%e0%a6%b2-%e0%a6%a6%e0%a7%87%e0%a6%b6-%e0%a6%97%e0%a7%81%e0%a6%b2%e0%a7%8b%e0%a6%95%e0%a7%87-%e0%a6%a1%e0%a6%bf/13520/
+- IPE Association, SUST: https://www.facebook.com/share/p/1D8grQpzuH/
+- SIPEAA (SUST IPE Alumni Association): https://www.facebook.com/share/p/1WVJRPJK9H/
+- Publician: https://www.facebook.com/share/1KzxqwRDUo/
+
+## Machine-Readable Discovery Files
+- Root Sitemap Index: https://rudrasarker.is-a.dev/sitemap.xml
+- Site Sitemap: https://rudrasarker.is-a.dev/site/sitemap.xml
+- Site2 Sitemap: https://rudrasarker.is-a.dev/site2/sitemap.xml
+- Site RSS 2.0 Feed: https://rudrasarker.is-a.dev/site/feed.xml
+- Site2 RSS 2.0 Feed: https://rudrasarker.is-a.dev/site2/feed.xml
