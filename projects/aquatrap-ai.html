@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AquaTrap-AI Project — Electrocoagulation Water Treatment with Optical AI Monitoring | Rudra Sarker</title>
+  <meta name="description" content="How AquaTrap-AI works: electrocoagulation water treatment plus calibrated optical AI monitoring. SIIF 2026 Bronze Prize (3rd prize category), Project Lead Rudra Sarker, SUST IPE. KIPA certificate #20261343." />
+  <meta name="keywords" content="AquaTrap-AI, AquaTrap AI, electrocoagulation water treatment, calibrated optical imaging, AI particulate quantification, SIIF 2026, SIIF 2026 Bronze Prize, 3rd prize category, Rudra Sarker, Rudra Sarkar, Team Innovate Bangladesh, SUST IPE, KIPA Certificate 20261343, UN SDG 6, clean water" />
+  <meta name="news_keywords" content="AquaTrap-AI, SIIF 2026, Bronze Prize, Rudra Sarker, Team Innovate Bangladesh, electrocoagulation" />
+  <link rel="canonical" href="https://rudrasarker.is-a.dev/site/projects/aquatrap-ai.html" />
+  <meta name="theme-color" content="#ffffff" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="author" content="Rudra Sarker" />
+  <meta name="generator" content="GitHub Pages" />
+  <link rel="alternate" type="application/rss+xml" title="Rudra Sarker Research &amp; Engineering Feed" href="https://rudrasarker.is-a.dev/site/feed.xml" />
+
+  <!-- Geographic & Identity Verification -->
+  <meta name="geo.region" content="BD-43" />
+  <meta name="geo.placename" content="Sylhet, Bangladesh" />
+  <link rel="me" href="https://orcid.org/0009-0001-4545-0932" />
+  <link rel="me" href="https://github.com/rudra496" />
+  <link rel="me" href="https://www.linkedin.com/in/rudrasarker" />
+  <link rel="me" href="https://www.researchgate.net/profile/Rudra-Sarker-3" />
+  <link rel="me" href="https://www.wikidata.org/wiki/Q141222663" />
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Rudra Sarker Portfolio" />
+  <meta property="og:locale" content="en_US" />
+  <link rel="preload" as="image" href="../figures/siif-2026-bangladesh-team-seoul.jpg" fetchpriority="high" />
+  <meta property="og:title" content="AquaTrap-AI: Electrocoagulation Water Treatment with Calibrated Optical AI Monitoring" />
+  <meta property="og:description" content="SIIF 2026 Bronze Prize (3rd prize category) project led by Rudra Sarker (SUST IPE) with Team Innovate Bangladesh — how the system works, the KIPA certificate and the team." />
+  <meta property="og:url" content="https://rudrasarker.is-a.dev/site/projects/aquatrap-ai.html" />
+  <meta property="og:image" content="https://rudrasarker.is-a.dev/site/figures/siif-2026-bangladesh-team-seoul.jpg" />
+  <meta property="og:image:alt" content="Team Innovate Bangladesh holding the Bangladeshi flag, KIPA Bronze Prize Certificate and Bronze Medal at SIIF 2026 in Seoul" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1238" />
+  <meta property="og:image:height" content="698" />
+  <link rel="sitemap" type="application/xml" title="Sitemap" href="https://rudrasarker.is-a.dev/site/sitemap.xml" />
+  <meta property="article:modified_time" content="2026-12-07T11:44:00+06:00" />
+  <meta property="article:author" content="Rudra Sarker" />
+  <meta property="article:section" content="Hardware &amp; Robotics" />
+  <meta property="article:tag" content="AquaTrap-AI" />
+  <meta property="article:tag" content="SIIF 2026" />
+  <meta property="article:tag" content="Rudra Sarker" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@Rudra496" />
+  <meta name="twitter:creator" content="@Rudra496" />
+  <meta name="twitter:title" content="AquaTrap-AI — Electrocoagulation Water Treatment with Optical AI Monitoring" />
+  <meta name="twitter:description" content="SIIF 2026 Bronze Prize (3rd prize category). How AquaTrap-AI works, the KIPA certificate #20261343, the team and the press coverage." />
+  <meta name="twitter:image" content="https://rudrasarker.is-a.dev/site/figures/siif-2026-bangladesh-team-seoul.jpg" />
+
+  <link rel="dns-prefetch" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" /></noscript>
+  <link rel="stylesheet" href="../styles_global.css" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="icon" href="../favicon.ico" />
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "@id": "https://rudrasarker.is-a.dev/site/projects/aquatrap-ai.html",
+  "name": "AquaTrap-AI: Electrocoagulation Water Treatment with Calibrated Optical AI Monitoring",
+  "alternateName": [
+    "AquaTrap AI",
+    "AquaTrapAI"
+  ],
+  "description": "How AquaTrap-AI works: electrocoagulation water treatment plus calibrated optical AI monitoring. SIIF 2026 Bronze Prize (3rd prize category), Project Lead Rudra Sarker, SUST IPE. KIPA certificate #20261343.",
+  "url": "https://rudrasarker.is-a.dev/site/projects/aquatrap-ai.html",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://rudrasarker.is-a.dev/site/projects/aquatrap-ai.html"
+  },
+  "image": [
+    {
+      "@type": "ImageObject",
+      "url": "https://rudrasarker.is-a.dev/site/figures/siif-2026-bangladesh-team-seoul.jpg",
+      "width": 1238,
+      "height": 698
+    },
+    {
+      "@type": "ImageObject",
+      "url": "https://rudrasarker.is-a.dev/site/figures/siif-2026-bronze-medal-certificate.jpg",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "@type": "ImageObject",
+      "url": "https://rudrasarker.is-a.dev/site/figures/siif-2026-official-certificate.jpg",
+      "width": 1620,
+      "height": 2284
+    }
+  ],
+  "inLanguage": "en",
+  "dateModified": "2026-12-07T11:44:00+06:00",
+  "author": {
+    "@type": "Person",
+    "name": "Rudra Sarker",
+    "alternateName": [
+      "Rudra Sarkar",
+      "rudra496"
+    ],
+    "url": "https://rudrasarker.is-a.dev/site/",
+    "affiliation": {
+      "@type": "CollegeOrUniversity",
+      "name": "Shahjalal University of Science and Technology (SUST)",
+      "url": "https://www.sust.edu/"
+    },
+    "sameAs": [
+      "https://orcid.org/0009-0001-4545-0932",
+      "https://github.com/rudra496",
+      "https://www.linkedin.com/in/rudrasarker",
+      "https://www.researchgate.net/profile/Rudra-Sarker-3",
+      "https://www.wikidata.org/wiki/Q141222663",
+      "https://x.com/Rudra496"
+    ],
+    "award": "Bronze Prize (3rd Prize Category, Certificate #20261343) — Seoul International Invention Fair (SIIF) 2026",
+    "@id": "https://rudrasarker.is-a.dev/site/#rudrasarker"
+  },
+  "award": "Bronze Prize (3rd Prize Category, Certificate #20261343) — Seoul International Invention Fair (SIIF) 2026",
+  "about": [
+    {
+      "@type": "Event",
+      "name": "Seoul International Invention Fair (SIIF) 2026",
+      "startDate": "2026-12-02",
+      "endDate": "2026-12-05",
+      "location": {
+        "@type": "Place",
+        "name": "COEX Convention & Exhibition Center, Hall C",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Gangnam-gu, Seoul",
+          "addressCountry": "KR"
+        }
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "Ministry of Intellectual Property (MOIP) & Korea Invention Promotion Association (KIPA)"
+      }
+    },
+    {
+      "@type": "Thing",
+      "name": "AquaTrap-AI",
+      "description": "A System and Method for Electrocoagulation Treatment and Calibrated Optical Quantification of Particulate Contaminants in Water"
+    }
+  ],
+  "citation": [
+    "https://www.bssnews.net/bangla/news/366740",
+    "https://www.jagonews24.com/jago-jobs/news/1186861",
+    "https://thedailycampus.com/engineering-university/285490",
+    "https://rtvonline.com/probash/419801",
+    "https://dailynewnation.com/news/875488",
+    "https://www.agradut.net/campus/18958",
+    "https://www.banglatelegraph.com/article/241867",
+    "https://www.dinajpurtv.com/information-technology/42147",
+    "https://biplobibarta.com/post/8978/",
+    "https://www.newswatchbd.com/%e0%a6%ac%e0%a6%bf%e0%a6%b6%e0%a7%8d%e0%a6%ac-%e0%a6%ae%e0%a7%8b%e0%a6%a1%e0%a6%bc%e0%a6%b2-%e0%a6%a6%e0%a7%87%e0%a6%b6-%e0%a6%97%e0%a7%81%e0%a6%b2%e0%a7%8b%e0%a6%95%e0%a7%87-%e0%a6%a1%e0%a6%bf/13520/"
+  ],
+  "subjectOf": {
+    "@type": "NewsArticle",
+    "@id": "https://rudrasarker.is-a.dev/site/blog/siif-2026-aquatrap-ai-bronze-medal-seoul-rudra-sarker.html",
+    "url": "https://rudrasarker.is-a.dev/site/blog/siif-2026-aquatrap-ai-bronze-medal-seoul-rudra-sarker.html",
+    "headline": "SIIF 2026 Bronze Prize: Rudra Sarker Leads AquaTrap-AI in Seoul (Team Innovate Bangladesh)"
+  },
+  "isAccessibleForFree": true,
+  "keywords": [
+    "AquaTrap-AI",
+    "electrocoagulation water treatment",
+    "calibrated optical imaging",
+    "AI particulate quantification",
+    "SIIF 2026",
+    "SIIF 2026 Bronze Prize",
+    "3rd prize category",
+    "Rudra Sarker",
+    "Rudra Sarkar",
+    "Team Innovate Bangladesh",
+    "SUST IPE",
+    "KIPA Certificate 20261343"
+  ],
+  "copyrightYear": 2026
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://rudrasarker.is-a.dev/site/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Projects",
+      "item": "https://rudrasarker.is-a.dev/site/projects.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "AquaTrap-AI",
+      "item": "https://rudrasarker.is-a.dev/site/projects/aquatrap-ai.html"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is AquaTrap-AI?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "AquaTrap-AI is a water-treatment system that combines low-voltage electrocoagulation with calibrated optical imaging and AI analysis to remove suspended particulate contaminants from water and measure how many were removed."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What did AquaTrap-AI win at SIIF 2026?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "AquaTrap-AI won the Bronze Prize — the 3rd prize category at the Seoul International Invention Fair 2026, behind the Gold and Silver tiers — recorded on KIPA certificate #20261343, in a field of 535 teams from 35 countries."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Who led the AquaTrap-AI project?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Rudra Sarker, a student of Industrial & Production Engineering at Shahjalal University of Science & Technology (SUST), led the project as Project Lead of Team Innovate Bangladesh. His name is printed on the certificate as Rudra Sarkar."
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <header class="header">
+    <nav class="nav-container" aria-label="Primary">
+      <a href="../index.html" class="nav-brand">RUDRA SARKER</a>
+      <button id="menu-toggle" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-links">
+        <i class="fas fa-bars" aria-hidden="true"></i>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li class="nav-item">
+          <a href="../index.html" class="nav-link">Home</a>
+        </li>
+        <li class="nav-item has-dropdown">
+          <a href="../projects.html" class="nav-link active">Projects <i class="fas fa-chevron-down nav-arrow"></i></a>
+          <ul class="nav-dropdown">
+            <li>
+              <a href="../projects.html#section-software" class="dropdown-link">
+                <span class="dropdown-title"><i class="fas fa-code-branch" style="color:var(--primary-color)"></i> Software Repositories</span>
+                <span class="dropdown-desc">10 CERN Zenodo Concept DOIs</span>
+              </a>
+            </li>
+            <li>
+              <a href="../projects.html#section-hardware" class="dropdown-link">
+                <span class="dropdown-title"><i class="fas fa-microchip" style="color:#f59e0b"></i> Hardware &amp; Robotics</span>
+                <span class="dropdown-desc">Prototypes &amp; Assistive Devices</span>
+              </a>
+            </li>
+            <li>
+              <a href="../projects.html" class="dropdown-link">
+                <span class="dropdown-title"><i class="fas fa-layer-group" style="color:var(--primary-color)"></i> All Engineering Projects</span>
+                <span class="dropdown-desc">Interactive Category Filter Hub</span>
+              </a>
+            </li>
+          </ul>
+        </li>
+        <li class="nav-item has-dropdown">
+          <a href="../blog.html" class="nav-link">Research &amp; Articles <i class="fas fa-chevron-down nav-arrow"></i></a>
+          <ul class="nav-dropdown">
+            <li>
+              <a href="../blog.html" class="dropdown-link">
+                <span class="dropdown-title"><i class="fas fa-search" style="color:var(--primary-color)"></i> Grand Blog Hub</span>
+                <span class="dropdown-desc">35 Inverted-Search Articles</span>
+              </a>
+            </li>
+            <li>
+              <a href="../blog.html?filter=recent" class="dropdown-link">
+                <span class="dropdown-title"><i class="fas fa-clock" style="color:#0284c7"></i> Recent Posts</span>
+                <span class="dropdown-desc">Latest 2026 Publications &amp; News</span>
+              </a>
+            </li>
+            <li>
+              <a href="../blog/siif-2026-aquatrap-ai-bronze-medal-seoul-rudra-sarker.html" class="dropdown-link">
+                <span class="dropdown-title"><i class="fas fa-medal" style="color:#f59e0b"></i> SIIF 2026 Bronze Prize</span>
+                <span class="dropdown-desc">Seoul Invention Fair &middot; AquaTrap-AI</span>
+              </a>
+            </li>
+            <li>
+              <a href="../blog/ethnoveterinary-herbal-practices-poultry-journal-of-ethnopharmacology.html" class="dropdown-link">
+                <span class="dropdown-title"><i class="fas fa-book-open" style="color:#10b981"></i> Elsevier Q1 Study</span>
+                <span class="dropdown-desc">J. Ethnopharmacology (IF 6.8)</span>
+              </a>
+            </li>
+          </ul>
+        </li>
+        <li class="nav-item has-dropdown dropdown-align-right">
+          <a href="../gallery.html" class="nav-link">Honors &amp; Press <i class="fas fa-chevron-down nav-arrow"></i></a>
+          <ul class="nav-dropdown">
+            <li>
+              <a href="../achievements.html" class="dropdown-link">
+                <span class="dropdown-title"><i class="fas fa-trophy" style="color:#ffd700"></i> Awards &amp; Recognitions</span>
+                <span class="dropdown-desc">SIIF 2026, Rice360, SUST Hub</span>
+              </a>
+            </li>
+            <li>
+              <a href="../blog/media-coverage-achievements-rudra-sarker.html" class="dropdown-link">
+                <span class="dropdown-title"><i class="fas fa-newspaper" style="color:var(--primary-color)"></i> In The Press</span>
+                <span class="dropdown-desc">Prothom Alo, BSS &amp; JagoNews24</span>
+              </a>
+            </li>
+            <li>
+              <a href="../gallery.html" class="dropdown-link">
+                <span class="dropdown-title"><i class="fas fa-certificate" style="color:#ffd700"></i> Gallery &amp; Certificates</span>
+                <span class="dropdown-desc">Credentials &amp; Milestones</span>
+              </a>
+            </li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a href="../contact.html" class="nav-link">Contact</a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+<article class="project-detail" itemscope itemtype="https://schema.org/CreativeWork">
+
+  <div style="background: linear-gradient(135deg, #0f172a 0%, #1d4ed8 55%, #0284c7 100%); padding: 3.25rem 2rem; margin-bottom: 2rem; border-radius: 10px; text-align: center;">
+    <div style="margin-bottom: 1rem;">
+      <span style="display:inline-block;padding:5px 14px;background:rgba(245,158,11,0.22);color:#fde68a;border:1px solid rgba(251,191,36,0.5);border-radius:20px;font-size:0.82rem;letter-spacing:0.04em;text-transform:uppercase;font-weight:700;">
+        🥉 AquaTrap-AI · SIIF 2026 Bronze Prize · 3rd Prize Category · KIPA Certificate #20261343
+      </span>
+    </div>
+    <h1 itemprop="name" style="color: #fff; font-size: clamp(1.5rem, 4vw, 2.45rem); margin: 0 0 0.85rem; line-height: 1.28;">
+      AquaTrap-AI: Electrocoagulation Water Treatment with Calibrated Optical AI Monitoring
+    </h1>
+    <p itemprop="description" style="color: #e0f2fe; font-size: 1.02rem; max-width: 820px; margin: 0 auto; line-height: 1.6;">
+      A batch electrocoagulation reactor paired with a calibrated optical imaging rig and a computer-vision pipeline that counts suspended particulates before and after treatment. SIIF 2026 Bronze Prize (3rd prize category); Project Lead Rudra Sarker (SUST IPE).
+    </p>
+  </div>
+
+  <nav aria-label="Breadcrumb" style="font-size:0.9rem;margin-bottom:1.5rem;padding:0 1rem;">
+    <a href="../index.html">Home</a> &raquo; <a href="../projects.html">Projects</a> &raquo; <a href="../projects.html#section-hardware">Hardware &amp; Robotics</a> &raquo; AquaTrap-AI
+  </nav>
+
+  <p style="font-size: 1rem; color: var(--text-color); margin: 0 1rem 2rem; font-style: italic;">
+    Project reference page · Project Lead <strong><a href="../index.html">Rudra Sarker</a></strong> · Updated <time datetime="2026-12-07" itemprop="dateModified">December 7, 2026</time> · 5 min read
+  </p>
+
+  <section class="project-content" style="padding: 0 1rem;">
+
+    <!-- At a glance -->
+    <div style="background: rgba(2,132,199,0.08); border: 1px solid rgba(2,132,199,0.35); border-left: 5px solid #0284c7; padding: 1.25rem 1.5rem; border-radius: 8px; margin-bottom: 2rem;">
+      <h2 style="margin-top: 0; font-size: 1.15rem; color: #0284c7;"><i class="fas fa-award"></i> AquaTrap-AI at a Glance</h2>
+      <ul style="margin: 0.5rem 0 0; line-height: 1.75;">
+        <li><strong>Project:</strong> AquaTrap-AI — electrocoagulation water treatment with calibrated optical quantification of particulate contaminants.</li>
+        <li><strong>Registered Invention Title (KIPA certificate):</strong> <em>"A System and Method for Electrocoagulation Treatment and Calibrated Optical Quantification of Particulate Contaminants in Water"</em>.</li>
+        <li><strong>Team:</strong> Team Innovate Bangladesh, the sole delegation from Bangladesh at the fair.</li>
+        <li><strong>Project Lead:</strong> <strong>Rudra Sarker</strong> (certificate spelling: <em>Rudra Sarkar</em>), student of Industrial &amp; Production Engineering (IPE), Shahjalal University of Science &amp; Technology (SUST), Sylhet.</li>
+        <li><strong>Award:</strong> <strong>Bronze Prize — SIIF's 3rd prize category, behind the Gold and Silver tiers</strong> — Seoul International Invention Fair (SIIF) 2026, Korea Invention Promotion Association (KIPA) certificate #20261343.</li>
+        <li><strong>Event:</strong> December 2–5, 2026 (award ceremony December 4, 2026), COEX Convention &amp; Exhibition Center, Hall C, Gangnam-gu, Seoul, South Korea.</li>
+        <li><strong>Scale:</strong> 535 teams and about 600 inventors from 35 countries (BSS News).</li>
+        <li><strong>Alignment:</strong> UN Sustainable Development Goal 6 — clean water and sanitation.</li>
+      </ul>
+    </div>
+
+    <figure style="margin: 2rem 0; text-align: center;">
+      <img src="../figures/siif-2026-bangladesh-team-seoul.jpg" width="1238" height="698" fetchpriority="high" alt="Team Innovate Bangladesh holding the Bangladeshi flag, KIPA Bronze Prize Certificate and Bronze Medal at SIIF 2026 in COEX Seoul" style="width: 100%; max-width: 900px; border-radius: 10px; box-shadow: 0 12px 28px rgba(0,0,0,0.16); border: 1px solid var(--border-color, #cbd5e1);" loading="eager" />
+      <figcaption style="font-size: 0.88rem; color: var(--text-muted); margin-top: 0.75rem;">
+        Team Innovate Bangladesh at COEX Hall C, Seoul, with the Bangladeshi flag, the KIPA Bronze Prize certificate (#20261343) and the Bronze Medal.
+      </figcaption>
+    </figure>
+
+    <h2>About the Project</h2>
+    <p>
+      AquaTrap-AI was built to close a practical gap: a treatment unit that can show, with numbers, how much suspended material each batch removed. The project lead drew on hardware and systems training in the Industrial &amp; Production Engineering department at SUST, and the team presented the project onsite at COEX Hall C in Seoul.
+    </p>
+    <p>
+      Across a treatment cycle the electrocoagulation module removes suspended material, and the optical stage reports the change in particulate concentration, so each batch ends with both treated water and a measurement of what was removed. The approach aligns with UN Sustainable Development Goal 6 (clean water and sanitation).
+    </p>
+
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.25rem; margin: 1.75rem 0;">
+      <figure style="margin: 0; text-align: center;">
+        <img src="../figures/siif-2026-bronze-medal-certificate.jpg" width="1200" height="1600" alt="Engraved SIIF 2026 bronze medal in its presentation case beside the KIPA Bronze Prize certificate 20261343" style="width: 100%; border-radius: 10px; box-shadow: 0 8px 20px rgba(0,0,0,0.12);" loading="lazy" />
+        <figcaption style="font-size: 0.88rem; color: var(--text-muted); margin-top: 0.6rem;">The engraved SIIF 2026 bronze medal and the KIPA Bronze Prize certificate (#20261343).</figcaption>
+      </figure>
+      <figure style="margin: 0; text-align: center;">
+        <img src="../figures/siif-2026-official-certificate.jpg" width="1620" height="2284" alt="Official KIPA SIIF 2026 Bronze Prize certificate number 20261343 issued December 2 to 5, 2026" style="width: 100%; border-radius: 10px; box-shadow: 0 8px 20px rgba(0,0,0,0.12);" loading="lazy" />
+        <figcaption style="font-size: 0.88rem; color: var(--text-muted); margin-top: 0.6rem;">The official KIPA certificate, number 20261343, presented to seven inventors from Bangladesh.</figcaption>
+      </figure>
+    </div>
+
+    <h2>Recognition at SIIF 2026 in Seoul</h2>
+    <p>
+      Team Innovate Bangladesh earned the <strong>Bronze Prize — the fair's 3rd prize category, behind the Gold and Silver tiers</strong> — for AquaTrap-AI at the Seoul International Invention Fair (SIIF) 2026, which ran from December 2 to December 5, 2026 at COEX Hall C in Gangnam-gu, Seoul. The fair was organized by South Korea's Ministry of Intellectual Property (MOIP) and the Korea Invention Promotion Association (KIPA), with WIPO and IFIA patronage. National wire service <a href="https://www.bssnews.net/bangla/news/366740" target="_blank" rel="noopener noreferrer">BSS News</a> reported 535 teams and about 600 inventors from 35 countries, with the award ceremony on December 4, 2026.
+    </p>
+    <p>
+      Team Innovate Bangladesh was the sole delegation representing the country at the fair.
+    </p>
+
+    <h2>The Team on the Certificate</h2>
+    <p>
+      The KIPA certificate names seven inventors from Bangladesh. Roles below follow the BSS report; one certificate recipient, Laboni Akhtar Popy, is not described in that report.
+    </p>
+
+    <div style="overflow-x: auto; margin: 1.5rem 0;">
+      <table style="width: 100%; border-collapse: collapse; font-size: 0.94rem;">
+        <thead>
+          <tr style="background: rgba(2,132,199,0.12);">
+            <th style="text-align:left; padding: 0.7rem 0.9rem; border: 1px solid rgba(148,163,184,0.35);">Name (as on the certificate)</th>
+            <th style="text-align:left; padding: 0.7rem 0.9rem; border: 1px solid rgba(148,163,184,0.35);">Role (BSS report)</th>
+            <th style="text-align:left; padding: 0.7rem 0.9rem; border: 1px solid rgba(148,163,184,0.35);">Institution (BSS report)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td style="padding: 0.65rem 0.9rem; border: 1px solid rgba(148,163,184,0.3);">Md. Abid Ahnaf</td><td style="padding: 0.65rem 0.9rem; border: 1px solid rgba(148,163,184,0.3);">Team Leader</td><td style="padding: 0.65rem 0.9rem; border: 1px solid rgba(148,163,184,0.3);">Army IBA, Savar</td></tr>
+          <tr><td style="padding: 0.65rem 0.9rem; border: 1px solid rgba(148,163,184,0.3);">Kazi Wasi Uddin Shad</td><td style="padding: 0.65rem 0.9rem; border: 1px solid rgba(148,163,184,0.3);">Co-Leader</td><td style="padding: 0.65rem 0.9rem; border: 1px solid rgba(148,163,184,0.3);">Sabujbagh Govt. College, Dhaka</td></tr>
+          <tr style="background: rgba(2,132,199,0.06);"><td style="padding: 0.65rem 0.9rem; border: 1px solid rgba(148,163,184,0.3);"><strong>Rudra Sarkar</strong> (site spelling: Rudra Sarker)</td><td style="padding: 0.65rem 0.9rem; border: 1px solid rgba(148,163,184,0.3);"><strong>Project Lead</strong></td><td style="padding: 0.65rem 0.9rem; border: 1px solid rgba(148,163,184,0.3);"><strong>Shahjalal University of Science &amp; Technology, Sylhet</strong></td></tr>
+          <tr><td style="padding: 0.65rem 0.9rem; border: 1px solid rgba(148,163,184,0.3);">Fahim Imrul</td><td style="padding: 0.65rem 0.9rem; border: 1px solid rgba(148,163,184,0.3);">Engineering &amp; technology member</td><td style="padding: 0.65rem 0.9rem; border: 1px solid rgba(148,163,184,0.3);">BAF Shaheen College</td></tr>
+          <tr><td style="padding: 0.65rem 0.9rem; border: 1px solid rgba(148,163,184,0.3);">Ittesum Fardin Sunbeam</td><td style="padding: 0.65rem 0.9rem; border: 1px solid rgba(148,163,184,0.3);">Information &amp; documentation member</td><td style="padding: 0.65rem 0.9rem; border: 1px solid rgba(148,163,184,0.3);">American International University-Bangladesh</td></tr>
+          <tr><td style="padding: 0.65rem 0.9rem; border: 1px solid rgba(148,163,184,0.3);">Laboni Akhtar Popy</td><td style="padding: 0.65rem 0.9rem; border: 1px solid rgba(148,163,184,0.3);">Named on the certificate</td><td style="padding: 0.65rem 0.9rem; border: 1px solid rgba(148,163,184,0.3);">&mdash;</td></tr>
+          <tr><td style="padding: 0.65rem 0.9rem; border: 1px solid rgba(148,163,184,0.3);">Asif Al Momen Chowdhury</td><td style="padding: 0.65rem 0.9rem; border: 1px solid rgba(148,163,184,0.3);">Research division member</td><td style="padding: 0.65rem 0.9rem; border: 1px solid rgba(148,163,184,0.3);">&mdash;</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>
+      BSS also names Fahad Mahmud as the team's data-analysis member. He is not among the seven names printed on the certificate.
+    </p>
+
+    <h2>Press Coverage</h2>
+    <p>Nine news reports covered the award — eight in Bangla and one in English. Each link below was opened and checked on December 7, 2026.</p>
+    <ul>
+      <li><strong>BSS News</strong> (national wire service, December 4, 2026): <a href="https://www.bssnews.net/bangla/news/366740" target="_blank" rel="noopener noreferrer">Bangladesh wins the Bronze Prize at the Seoul International Invention Fair (in Bangla)</a></li>
+      <li><strong>The Daily New Nation</strong> (English-language national daily, December 4, 2026): <a href="https://dailynewnation.com/news/875488" target="_blank" rel="noopener noreferrer">Bangladesh Wins Bronze at International Innovation Competition in Seoul</a></li>
+      <li><strong>JagoNews24</strong>: <a href="https://www.jagonews24.com/jago-jobs/news/1186861" target="_blank" rel="noopener noreferrer">Bangladesh wins Bronze at an invention competition in South Korea (in Bangla)</a></li>
+      <li><strong>The Daily Campus</strong>: <a href="https://thedailycampus.com/engineering-university/285490" target="_blank" rel="noopener noreferrer">Bangladesh wins Bronze at the Seoul international invention competition (in Bangla)</a></li>
+      <li><strong>RTV Online</strong>: <a href="https://rtvonline.com/probash/419801" target="_blank" rel="noopener noreferrer">Bangladesh earns the Bronze Prize at the Seoul International Invention Fair (in Bangla)</a></li>
+      <li><strong>Daily Agradut</strong>: <a href="https://www.agradut.net/campus/18958" target="_blank" rel="noopener noreferrer">Bangladesh wins Bronze at the Seoul international invention competition (in Bangla)</a></li>
+      <li><strong>Bangla Telegraph</strong>: <a href="https://www.banglatelegraph.com/article/241867" target="_blank" rel="noopener noreferrer">Bangladesh wins Bronze at the Seoul international invention competition (in Bangla)</a></li>
+      <li><strong>Dinajpur TV</strong>: <a href="https://www.dinajpurtv.com/information-technology/42147" target="_blank" rel="noopener noreferrer">Bangladesh's Bronze at the Seoul invention fair (in Bangla)</a></li>
+      <li><strong>Biplobi Barta</strong>: <a href="https://biplobibarta.com/post/8978/" target="_blank" rel="noopener noreferrer">Innovate Bangladesh placed third at an international invention competition in South Korea (in Bangla)</a></li>
+    </ul>
+
+    <h2>Frequently Asked Questions</h2>
+    <h3>What is AquaTrap-AI?</h3>
+    <p>AquaTrap-AI is a water-treatment system that combines low-voltage electrocoagulation with calibrated optical imaging and AI analysis to remove suspended particulate contaminants from water and measure how many were removed.</p>
+
+    <h3>What did AquaTrap-AI win at SIIF 2026?</h3>
+    <p>AquaTrap-AI won the Bronze Prize — the 3rd prize category at the Seoul International Invention Fair 2026, behind the Gold and Silver tiers — recorded on KIPA certificate #20261343, in a field of 535 teams from 35 countries.</p>
+
+    <h3>Who led the AquaTrap-AI project?</h3>
+    <p>Rudra Sarker, a student of Industrial &amp; Production Engineering at Shahjalal University of Science &amp; Technology (SUST), led the project as Project Lead of Team Innovate Bangladesh. His name is printed on the certificate as Rudra Sarkar.</p>
+
+    <h2>Related Pages</h2>
+    <ul>
+      <li><a href="../blog/siif-2026-aquatrap-ai-bronze-medal-seoul-rudra-sarker.html">Full story: SIIF 2026 Bronze Prize — leading AquaTrap-AI in Seoul</a></li>
+      <li><a href="../blog/media-coverage-achievements-rudra-sarker.html">Full media archive: SIIF 2026, SignTalk &amp; national press features</a></li>
+      <li><a href="../projects/team-signtalk.html">Team SignTalk: smart glove translating sign language</a></li>
+      <li><a href="../projects.html">All engineering projects</a></li>
+    </ul>
+
+    <h2>Contact</h2>
+    <p>Open to R&amp;D collaborations in water-quality instrumentation, climate technology and AI engineering:</p>
+    <ul>
+      <li><a href="https://github.com/rudra496" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> GitHub (@rudra496)</a></li>
+      <li><a href="https://www.linkedin.com/in/rudrasarker" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin"></i> LinkedIn (rudrasarker)</a></li>
+      <li><a href="https://orcid.org/0009-0001-4545-0932" target="_blank" rel="noopener noreferrer"><i class="fab fa-orcid"></i> ORCID (0009-0001-4545-0932)</a></li>
+      <li><a href="https://www.researchgate.net/profile/Rudra-Sarker-3" target="_blank" rel="noopener noreferrer"><i class="fas fa-flask"></i> ResearchGate</a></li>
+      <li><a href="https://x.com/Rudra496" target="_blank" rel="noopener noreferrer"><i class="fab fa-twitter"></i> X / Twitter (@Rudra496)</a></li>
+    </ul>
+  </section>
+
+  <a href="../projects.html" class="back-to-gallery" aria-label="Back to Projects"><i class="fas fa-arrow-left"></i> Back to Projects</a>
+</article>
+
+  </main>
+  <footer class="footer">
+    <p>&copy; 2026 Rudra Sarker. All rights reserved.</p>
+  </footer>
+  <script defer src="../main.js"></script>
+  <script defer src="../js/script.js"></script>
+</body>
+</html>

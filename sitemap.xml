@@ -6,7 +6,7 @@
         http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
   <url>
     <loc>https://rudrasarker.is-a.dev/site/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.00</priority>
     <image:image>
@@ -16,31 +16,31 @@
   </url>
   <url>
     <loc>https://rudrasarker.is-a.dev/site/projects.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://rudrasarker.is-a.dev/site/blog.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.00</priority>
   </url>
   <url>
     <loc>https://rudrasarker.is-a.dev/site/blog/index.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://rudrasarker.is-a.dev/site/achievements.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://rudrasarker.is-a.dev/site/gallery.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
@@ -64,7 +64,7 @@
   </url>
   <url>
     <loc>https://rudrasarker.is-a.dev/site/blog/siif-2026-aquatrap-ai-bronze-medal-seoul-rudra-sarker.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -86,6 +86,20 @@
     <image:image>
       <image:loc>https://rudrasarker.is-a.dev/site/figures/siif-2026-bronze-medal-certificate.jpg</image:loc>
       <image:title>SIIF 2026 Bronze Medal and KIPA Certificate close-up</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://rudrasarker.is-a.dev/site/figures/siif-2026-official-certificate.jpg</image:loc>
+      <image:title>Official KIPA SIIF 2026 Bronze Prize Certificate #20261343</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://rudrasarker.is-a.dev/site/projects/aquatrap-ai.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://rudrasarker.is-a.dev/site/figures/siif-2026-bangladesh-team-seoul.jpg</image:loc>
+      <image:title>Team Innovate Bangladesh with the KIPA Bronze Prize Certificate at SIIF 2026 Seoul</image:title>
     </image:image>
     <image:image>
       <image:loc>https://rudrasarker.is-a.dev/site/figures/siif-2026-official-certificate.jpg</image:loc>

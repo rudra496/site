@@ -16,13 +16,15 @@
 ## Flagship International Award — SIIF 2026 Bronze Prize (Seoul)
 - Event: Seoul International Invention Fair (SIIF) 2026 (December 2–5, 2026; Award Ceremony Dec 4, 2026) at COEX Hall C, Gangnam-gu, Seoul, South Korea.
 - Organizers & Patronage: South Korea Ministry of Intellectual Property (MOIP) and Korea Invention Promotion Association (KIPA), with WIPO and IFIA patronage.
-- Distinction: Bronze Prize — 3rd prize category tier (alongside Gold and Silver tiers) among 535 inventions from 35 countries; Team Innovate Bangladesh was the sole participating delegation from Bangladesh.
+- Distinction: Bronze Prize — 3rd prize category tier (alongside Gold and Silver tiers) among 535 teams from 35 countries; Team Innovate Bangladesh was the sole participating delegation from Bangladesh.
+- Scale (BSS News): 535 teams and about 600 inventors from 35 countries.
 - Certificate Number: KIPA Certificate #20261343.
 - Invention Name: AquaTrap-AI ("A System and Method for Electrocoagulation Treatment and Calibrated Optical Quantification of Particulate Contaminants in Water").
 - Role of Rudra Sarker: Project Lead, AquaTrap-AI (Seoul onsite presenter).
 - Canonical Feature Article (site): https://rudrasarker.is-a.dev/site/blog/siif-2026-aquatrap-ai-bronze-medal-seoul-rudra-sarker.html
 - Canonical Feature Article (site2): https://rudrasarker.is-a.dev/site2/blog/siif-2026-aquatrap-ai-bronze-medal-seoul-rudra-sarker.html
 - Full Media Archive: https://rudrasarker.is-a.dev/site/blog/media-coverage-achievements-rudra-sarker.html
+- AquaTrap-AI Project Reference Page: https://rudrasarker.is-a.dev/site/projects/aquatrap-ai.html
 
 ## Peer-Reviewed Publication & Open Science
 - Elsevier Q1 Journal Article: "Ethnoveterinary herbal practices are associated with reduced within-farm antibiotic use and improved farm performance in commercial poultry in Bangladesh: A multi-district cross-sectional study", Journal of Ethnopharmacology, Vol. 373, Art. 122316 (DOI: 10.1016/j.jep.2026.122316; Authors: J. M. Nirjus, M. Saha, Rudra Sarker).
