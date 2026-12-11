@@ -27,12 +27,6 @@
     <priority>1.00</priority>
   </url>
   <url>
-    <loc>https://rudrasarker.is-a.dev/site/blog/index.html</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.90</priority>
-  </url>
-  <url>
     <loc>https://rudrasarker.is-a.dev/site/achievements.html</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
@@ -64,7 +58,7 @@
   </url>
   <url>
     <loc>https://rudrasarker.is-a.dev/site/blog/siif-2026-aquatrap-ai-bronze-medal-seoul-rudra-sarker.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -174,7 +168,7 @@
   </url>
   <url>
     <loc>https://rudrasarker.is-a.dev/site/blog/media-coverage-achievements-rudra-sarker.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
