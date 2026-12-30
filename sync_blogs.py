@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-sync_blogs.py - Automated Blog Synchronization Engine for rudra496.github.io/site
+sync_blogs.py - Automated Blog Synchronization Engine for rudrasarker.is-a.dev/site
 Author: Rudra Sarker
 Maintained by: Rudra Junior
 
@@ -236,7 +236,7 @@ def update_sitemap(blog_files):
     added = 0
 
     for bf in blog_files:
-        loc_str = f"https://rudra496.github.io/site/blog/{bf}"
+        loc_str = f"https://rudrasarker.is-a.dev/site/blog/{bf}"
         if loc_str not in sitemap_content:
             new_url_entry = f"""  <url>
     <loc>{loc_str}</loc>
