@@ -6,7 +6,14 @@
     <atom:link href="https://rudrasarker.is-a.dev/site/feed.xml" rel="self" type="application/rss+xml" />
     <description>SIIF 2026 Bronze Prize Winner, Elsevier Q1 Researcher, AI &amp; Robotics Engineer at SUST.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 11:44:00 +0600</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 18:45:00 +0600</lastBuildDate>
+    <item>
+      <title>antigravity-skillkit: Offline Rust Scanner, SHA-256 Lockfile &amp; ML Router for AI Agent Skills</title>
+      <link>https://rudrasarker.is-a.dev/site/blog/antigravity-skillkit-offline-rust-scanner-ml-router.html</link>
+      <guid isPermaLink="true">https://rudrasarker.is-a.dev/site/blog/antigravity-skillkit-offline-rust-scanner-ml-router.html</guid>
+      <pubDate>Fri, 01 Jan 2027 18:45:00 +0600</pubDate>
+      <description>How I built antigravity-skillkit (SkillKit v0.4.1): a zero-network Rust CLI (agyskill) with SARIF 2.1.0 auditing, Trojan-Source Unicode stripping, FIPS 180-4 SHA-256 lockfiles, 144-case LOO-CV ML routing, a published GitHub Marketplace Action, and 18 universal 80/20 skills.</description>
+    </item>
     <item>
       <title>SIIF 2026 Bronze Medal: Rudra Sarker Leads AquaTrap-AI to Bronze Prize in Seoul</title>
       <link>https://rudrasarker.is-a.dev/site/blog/siif-2026-aquatrap-ai-bronze-medal-seoul-rudra-sarker.html</link>
