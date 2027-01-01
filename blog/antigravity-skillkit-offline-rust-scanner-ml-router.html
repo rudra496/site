@@ -4,52 +4,66 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="referrer" content="strict-origin-when-cross-origin" />
-  <title>antigravity-skillkit: Offline Rust Scanner, SHA-256 Lockfile &amp; ML Router for AI Agent Skills</title>
-  <meta name="description" content="How I built antigravity-skillkit (SkillKit v0.4.1): a zero-network Rust CLI (agyskill) with SARIF 2.1.0 auditing, Trojan-Source Unicode stripping, FIPS 180-4 SHA-256 lockfiles, LOO-CV ML routing, a GitHub Marketplace Action, and 18 universal 80/20 skills." />
-  <meta name="keywords" content="antigravity-skillkit, agyskill, Antigravity IDE, agent skills, SKILL.md, security scanner, SARIF 2.1.0, prompt injection, Trojan Source CVE-2021-42574, SHA-256 lockfile, SkillBloat, BM25, Rust CLI, GitHub Actions Marketplace, Claude Code, Codex, Cursor, Windsurf, Gemini CLI, Rudra Sarker" />
+  <title>antigravity-skillkit v0.4.1: Zero-Trust Rust Scanner, SHA-256 Lockfile &amp; ML Router for AI Agent Skills | Rudra Sarker</title>
+  <meta name="description" content="Complete engineering deep-dive on antigravity-skillkit (SkillKit v0.4.1): offline zero-network Rust CLI (agyskill, 18 commands), SARIF 2.1.0 security auditing, Trojan-Source CVE-2021-42574 sanitizer, FIPS 180-4 SHA-256 lockfile, 144-case LOO-CV ML router, GitHub Marketplace Action, and 18 universal 80/20 SKILL.md skills." />
+  <meta name="keywords" content="antigravity-skillkit, agyskill, Antigravity IDE, agent skills, SKILL.md security scanner, SARIF 2.1.0, prompt injection scanner, Trojan Source CVE-2021-42574, Lethal Trifecta, SHA-256 lockfile, SkillBloat, BM25 router, LLM evaluation, Rust CLI, GitHub Actions Marketplace, Claude Code skills, OpenAI Codex, Cursor rules, Windsurf, Gemini CLI, Rudra Sarker" />
   <link rel="canonical" href="https://rudrasarker.is-a.dev/site/blog/antigravity-skillkit-offline-rust-scanner-ml-router.html" />
-  <meta name="theme-color" content="#ffffff" />
+  <meta name="theme-color" content="#0f172a" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
   <meta name="author" content="Rudra Sarker" />
   <meta name="generator" content="GitHub Pages" />
+
   <!-- Open Graph -->
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="Rudra Sarker Portfolio" />
   <meta property="og:locale" content="en_US" />
-  <meta property="og:title" content="antigravity-skillkit: Offline Rust Scanner, Lockfile &amp; ML Router for SKILL.md Packs" />
-  <meta property="og:description" content="Audit, sanitize, lock, diff, graph, bundle &amp; route AI agent skills offline. 100/100 (A) self-audit, 90.7% baseline tokens saved, 97.6% Top-3 LOO-CV, published on GitHub Marketplace." />
+  <meta property="og:title" content="antigravity-skillkit v0.4.1: Zero-Trust Rust Scanner, SHA-256 Lockfile &amp; ML Router for AI Agent Skills" />
+  <meta property="og:description" content="Audit, sanitize, lock, diff, graph, bundle &amp; route SKILL.md packs offline. 100/100 (A) self-audit, 90.7% baseline tokens saved, 97.6% Top-3 LOO-CV, published live on GitHub Actions Marketplace." />
   <meta property="og:url" content="https://rudrasarker.is-a.dev/site/blog/antigravity-skillkit-offline-rust-scanner-ml-router.html" />
   <meta property="og:image" content="https://rudrasarker.is-a.dev/site/figures/antigravity-skillkit-cover.png" />
   <meta property="og:image:width" content="1280" />
   <meta property="og:image:height" content="640" />
+  <meta property="og:image:alt" content="antigravity-skillkit v0.4.1 social card: 100/100 SARIF self-audit, 90.7% tokens saved, 97.6% Top-3 LOO-CV, Marketplace Action live" />
   <meta property="article:published_time" content="2027-01-01" />
+  <meta property="article:modified_time" content="2027-01-01" />
   <meta property="article:author" content="Rudra Sarker" />
-  <!-- Twitter -->
+  <meta property="article:section" content="Developer Tools &amp; Security" />
+  <meta property="article:tag" content="Rust" />
+  <meta property="article:tag" content="AI Agent Security" />
+  <meta property="article:tag" content="SARIF" />
+  <meta property="article:tag" content="Open Source" />
+
+  <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="antigravity-skillkit v0.4.1: Zero-Trust Rust CLI for Agent Skills" />
-  <meta name="twitter:description" content="SARIF 2.1.0 audits, Trojan-Source Unicode stripping, FIPS SHA-256 lockfiles, 90.7% token savings &amp; GitHub Marketplace Action. By @Rudra496" />
+  <meta name="twitter:title" content="antigravity-skillkit v0.4.1: Offline Rust Security Scanner &amp; ML Router for SKILL.md" />
+  <meta name="twitter:description" content="18 offline Rust commands, 18 lean skills, 100/100 (A) self-audit, 90.7% tokens saved, 97.6% Top-3 LOO-CV &amp; GitHub Marketplace Action. By @Rudra496" />
   <meta name="twitter:creator" content="@Rudra496" />
   <meta name="twitter:image" content="https://rudrasarker.is-a.dev/site/figures/antigravity-skillkit-cover.png" />
+
+  <!-- Fonts & Icons -->
   <link rel="dns-prefetch" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'" />
   <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" /></noscript>
   <link rel="stylesheet" href="../styles_global.css" />
   <link rel="stylesheet" href="../css/style.css" />
   <link rel="icon" href="../favicon.ico" />
-  <!-- JSON-LD -->
+
+  <!-- Schema.org JSON-LD: BlogPosting + SoftwareSourceCode + BreadcrumbList + FAQPage -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
-    "headline": "antigravity-skillkit: Offline Rust Scanner, SHA-256 Lockfile & ML Router for AI Agent Skills",
-    "description": "How I built antigravity-skillkit (SkillKit v0.4.1): a zero-network Rust CLI (agyskill) with SARIF 2.1.0 auditing, Trojan-Source Unicode stripping, FIPS 180-4 SHA-256 lockfiles, LOO-CV ML routing, a GitHub Marketplace Action, and 18 universal 80/20 skills.",
+    "headline": "antigravity-skillkit v0.4.1: Zero-Trust Rust Scanner, SHA-256 Lockfile & ML Router for AI Agent Skills",
+    "description": "Complete engineering deep-dive on antigravity-skillkit (SkillKit v0.4.1): offline zero-network Rust CLI (agyskill, 18 commands), SARIF 2.1.0 security auditing, Trojan-Source CVE-2021-42574 sanitizer, FIPS 180-4 SHA-256 lockfile, 144-case LOO-CV ML router, GitHub Marketplace Action, and 18 universal 80/20 SKILL.md skills.",
     "url": "https://rudrasarker.is-a.dev/site/blog/antigravity-skillkit-offline-rust-scanner-ml-router.html",
+    "mainEntityOfPage": "https://rudrasarker.is-a.dev/site/blog/antigravity-skillkit-offline-rust-scanner-ml-router.html",
     "image": "https://rudrasarker.is-a.dev/site/figures/antigravity-skillkit-cover.png",
     "datePublished": "2027-01-01",
     "dateModified": "2027-01-01",
+    "wordCount": 2400,
     "author": {
       "@type": "Person",
       "name": "Rudra Sarker",
@@ -59,12 +73,27 @@
         "https://www.linkedin.com/in/rudrasarker",
         "https://x.com/Rudra496",
         "https://dev.to/rudra_sarker",
-        "https://www.researchgate.net/profile/Rudra-Sarker-3",
-        "https://youtube.com/@rudrasarker496"
+        "https://orcid.org/0009-0001-4545-0932",
+        "https://www.researchgate.net/profile/Rudra-Sarker-3"
       ]
     },
-    "publisher": {"@type": "Person", "name": "Rudra Sarker", "url": "https://rudrasarker.is-a.dev/site/"},
-    "keywords": ["antigravity-skillkit", "agyskill", "agent skills", "SKILL.md", "SARIF 2.1.0", "Rust CLI", "SHA-256 lockfile", "prompt injection", "GitHub Actions Marketplace", "LLM evaluation"]
+    "publisher": { "@type": "Person", "name": "Rudra Sarker", "url": "https://rudrasarker.is-a.dev/site/" },
+    "keywords": ["antigravity-skillkit", "agyskill", "agent skills", "SKILL.md", "SARIF 2.1.0", "Trojan Source", "CVE-2021-42574", "SHA-256 lockfile", "SkillBloat", "BM25", "Rust CLI", "GitHub Actions Marketplace", "Open Source"]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareSourceCode",
+    "name": "antigravity-skillkit",
+    "alternateName": "SkillKit",
+    "codeRepository": "https://github.com/rudra496/antigravity-skillkit",
+    "downloadUrl": "https://github.com/rudra496/antigravity-skillkit/releases/latest",
+    "license": "https://opensource.org/licenses/MIT",
+    "version": "0.4.1",
+    "programmingLanguage": ["Rust", "Python", "JavaScript", "PowerShell"],
+    "sameAs": ["https://github.com/marketplace/actions/antigravity-skillkit-agyskill"],
+    "author": { "@type": "Person", "name": "Rudra Sarker", "url": "https://github.com/rudra496" }
   }
   </script>
   <script type="application/ld+json">
@@ -74,13 +103,109 @@
     "itemListElement": [
       {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://rudrasarker.is-a.dev/site/"},
       {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://rudrasarker.is-a.dev/site/blog.html"},
-      {"@type": "ListItem", "position": 3, "name": "Developer Tools", "item": "https://rudrasarker.is-a.dev/site/blog.html#cat-tools"},
-      {"@type": "ListItem", "position": 4, "name": "antigravity-skillkit", "item": "https://rudrasarker.is-a.dev/site/blog/antigravity-skillkit-offline-rust-scanner-ml-router.html"}
+      {"@type": "ListItem", "position": 3, "name": "Systems & Dev Tools", "item": "https://rudrasarker.is-a.dev/site/blog.html?filter=tools"},
+      {"@type": "ListItem", "position": 4, "name": "antigravity-skillkit v0.4.1", "item": "https://rudrasarker.is-a.dev/site/blog/antigravity-skillkit-offline-rust-scanner-ml-router.html"}
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Are third-party SKILL.md agent skill packs safe to install blindly?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Agent skill directories bundle instructions, helper scripts, MCP configs, and sometimes package.json postinstall hooks. Run agyskill audit <dir> --fail-on high and agyskill sanitize <dir> before mounting to catch prompt injection, Trojan-Source bidi/ZWSP characters (CVE-2021-42574), remote shell droppers, unpinned npx -y MCP servers, and Lethal Trifecta combinations."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How much context does antigravity-skillkit save compared to eager skill loading?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Across all 18 universal skills in a 128k context window, progressive-disclosure YAML frontmatter costs 1,205 estimated always-on tokens (0.941%) versus 13,007 eager tokens, saving 90.7% of baseline context overhead."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does antigravity-skillkit work with Claude Code, Codex, Cursor, Windsurf, and Gemini CLI?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Every skill uses standard SKILL.md folders, and agyskill export . --target cursor|windsurf|codex|agents|claude|json compiles the pack directly into each tool's native rule format."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does SkillKit comply with Google Antigravity Terms of Service?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. It uses official extension surfaces only (plugin.json, skills.json, hooks.json, rules/) with zero OAuth or token extraction, zero proxying, and zero client binary patching."
+        }
+      }
     ]
   }
   </script>
   <link rel="alternate" type="application/rss+xml" title="Rudra Sarker Research &amp; Engineering Feed" href="https://rudrasarker.is-a.dev/site/feed.xml" />
   <link rel="sitemap" type="application/xml" title="Sitemap" href="https://rudrasarker.is-a.dev/site/sitemap.xml" />
+
+  <style>
+    .sk-article { max-width: 960px; margin: 0 auto; padding: 1.5rem 1.25rem 3rem; font-family: 'Inter', system-ui, -apple-system, sans-serif; line-height: 1.72; }
+    .sk-hero { background: linear-gradient(135deg, #050b16 0%, #0d253d 48%, #064e3b 100%); padding: 3rem 2rem; margin-bottom: 1.75rem; border-radius: 16px; text-align: center; border: 1px solid rgba(56,189,248,0.35); box-shadow: 0 18px 44px rgba(2,6,23,0.32); }
+    .sk-pill { display: inline-block; background: rgba(56,189,248,0.16); color: #7dd3fc; border: 1px solid rgba(56,189,248,0.5); padding: 0.35rem 0.95rem; border-radius: 999px; font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 1rem; }
+    .sk-hero h1 { color: #ffffff; font-size: clamp(1.65rem, 3.8vw, 2.55rem); margin: 0 0 0.9rem; line-height: 1.22; font-family: 'Exo 2', sans-serif; letter-spacing: -0.02em; }
+    .sk-hero p { color: #cbd5e1; font-size: 1.05rem; max-width: 740px; margin: 0 auto 1.4rem; line-height: 1.62; }
+    .sk-cta-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.65rem; }
+    .sk-btn { display: inline-flex; align-items: center; gap: 0.45rem; padding: 0.58rem 1.05rem; border-radius: 8px; font-size: 0.88rem; font-weight: 600; text-decoration: none; border: 1px solid rgba(148,163,184,0.38); color: #f8fafc; background: rgba(15,23,42,0.72); cursor: pointer; transition: transform .15s, border-color .15s; }
+    .sk-btn:hover { transform: translateY(-1px); border-color: #38bdf8; }
+    .sk-btn-primary { background: linear-gradient(90deg, #0284c7, #0d9488); border-color: transparent; color: #fff; }
+    .sk-meta-bar { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem; margin: 1.25rem 0 1.75rem; padding-bottom: 1rem; border-bottom: 1px solid rgba(148,163,184,0.28); }
+    .sk-author { display: flex; align-items: center; gap: 0.75rem; }
+    .sk-author img { width: 46px; height: 46px; border-radius: 50%; border: 2px solid #0284c7; object-fit: cover; }
+    .sk-kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(185px, 1fr)); gap: 0.9rem; margin: 1.5rem 0 2rem; }
+    .sk-kpi { background: linear-gradient(145deg, #0b1629, #11223d); border: 1px solid rgba(56,189,248,0.28); border-radius: 12px; padding: 1.05rem 1.1rem; color: #f8fafc; }
+    .sk-kpi .v { font-family: ui-monospace, Consolas, monospace; font-size: 1.55rem; font-weight: 800; color: #38bdf8; line-height: 1.15; }
+    .sk-kpi .v.g { color: #34d399; }
+    .sk-kpi .v.t { color: #22d3ee; }
+    .sk-kpi .v.a { color: #fbbf24; }
+    .sk-kpi .l { font-size: 0.78rem; color: #94a3b8; margin-top: 0.3rem; text-transform: uppercase; letter-spacing: 0.04em; font-weight: 600; }
+    .sk-toc { background: rgba(14,165,233,0.06); border: 1px solid rgba(14,165,233,0.25); border-left: 4px solid #0284c7; border-radius: 10px; padding: 1.1rem 1.35rem; margin: 0 0 2.2rem; }
+    .sk-toc h3 { margin: 0 0 0.6rem; font-size: 0.95rem; text-transform: uppercase; letter-spacing: 0.05em; color: #0284c7; }
+    .sk-toc ol { margin: 0; padding-left: 1.25rem; columns: 2; column-gap: 2rem; font-size: 0.92rem; }
+    @media(max-width:640px){ .sk-toc ol { columns: 1; } }
+    .sk-toc a { color: inherit; text-decoration: none; font-weight: 500; }
+    .sk-toc a:hover { color: #0284c7; text-decoration: underline; }
+    .sk-article h2 { font-family: 'Exo 2', sans-serif; font-size: clamp(1.32rem, 2.5vw, 1.65rem); margin: 2.6rem 0 0.9rem; padding-bottom: 0.45rem; border-bottom: 2px solid rgba(14,165,233,0.28); }
+    .sk-article h3 { font-size: 1.12rem; margin: 1.5rem 0 0.55rem; }
+    .sk-table-wrap { overflow-x: auto; margin: 1.25rem 0 1.6rem; border-radius: 10px; border: 1px solid rgba(148,163,184,0.28); }
+    .sk-table { width: 100%; border-collapse: collapse; font-size: 0.88rem; min-width: 560px; }
+    .sk-table th { background: #0f172a; color: #e2e8f0; text-align: left; padding: 0.7rem 0.85rem; font-weight: 700; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.04em; }
+    .sk-table td { padding: 0.62rem 0.85rem; border-top: 1px solid rgba(148,163,184,0.2); vertical-align: top; }
+    .sk-table tr:nth-child(even) td { background: rgba(148,163,184,0.06); }
+    .sk-num { text-align: right; font-family: ui-monospace, Consolas, monospace; white-space: nowrap; }
+    .sk-code { background: #0b1120; color: #e2e8f0; padding: 1.1rem 1.2rem; border-radius: 10px; overflow-x: auto; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 0.84rem; line-height: 1.62; border: 1px solid #1e293b; margin: 1rem 0 1.4rem; }
+    .sk-callout { border-radius: 10px; padding: 1.05rem 1.25rem; margin: 1.35rem 0; border: 1px solid rgba(245,158,11,0.38); border-left: 4px solid #f59e0b; background: rgba(245,158,11,0.08); font-size: 0.94rem; }
+    .sk-callout.info { border-color: rgba(14,165,233,0.38); border-left-color: #0284c7; background: rgba(14,165,233,0.07); }
+    .sk-callout.good { border-color: rgba(16,185,129,0.4); border-left-color: #10b981; background: rgba(16,185,129,0.07); }
+    .sk-fig { margin: 1.5rem 0 1.8rem; }
+    .sk-fig img { width: 100%; height: auto; border-radius: 12px; border: 1px solid rgba(148,163,184,0.28); box-shadow: 0 12px 30px rgba(2,6,23,0.16); display: block; }
+    .sk-fig figcaption { font-size: 0.84rem; opacity: 0.8; margin-top: 0.55rem; text-align: center; }
+    .sk-faq details { border: 1px solid rgba(148,163,184,0.3); border-radius: 10px; padding: 0.85rem 1.1rem; margin: 0.65rem 0; background: rgba(148,163,184,0.05); }
+    .sk-faq summary { font-weight: 700; cursor: pointer; font-size: 0.97rem; }
+    .sk-faq p { margin: 0.65rem 0 0; font-size: 0.93rem; }
+    .sk-tag-chip { display: inline-block; font-family: ui-monospace, Consolas, monospace; font-size: 0.76rem; padding: 2px 7px; border-radius: 5px; background: rgba(14,165,233,0.12); color: #0369a1; font-weight: 700; }
+    [data-theme="dark"] .sk-tag-chip { color: #7dd3fc; background: rgba(56,189,248,0.16); }
+    .sk-crit { background: rgba(239,68,68,0.14); color: #b91c1c; padding: 2px 7px; border-radius: 5px; font-family: ui-monospace, Consolas, monospace; font-size: 0.75rem; font-weight: 700; }
+    [data-theme="dark"] .sk-crit { color: #fca5a5; }
+    .sk-high { background: rgba(245,158,11,0.16); color: #b45309; padding: 2px 7px; border-radius: 5px; font-family: ui-monospace, Consolas, monospace; font-size: 0.75rem; font-weight: 700; }
+    [data-theme="dark"] .sk-high { color: #fcd34d; }
+    .sk-card-box { margin-top: 2.2rem; padding: 1.6rem; background: linear-gradient(145deg, #071120, #0f2540); border: 1px solid rgba(56,189,248,0.38); border-radius: 14px; color: #e2e8f0; }
+    .sk-card-box a { color: #38bdf8; font-weight: 600; }
+    .sk-share-row { display: flex; gap: 0.5rem; align-items: center; flex-wrap: wrap; }
+    .sk-copy-msg { font-size: 0.8rem; color: #10b981; font-weight: 700; display: none; }
+  </style>
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -91,170 +216,275 @@
         <i class="fas fa-bars" aria-hidden="true"></i>
       </button>
       <ul class="nav-links" id="nav-links">
-        <li class="nav-item">
-          <a href="../index.html" class="nav-link">Home</a>
-        </li>
-
+        <li class="nav-item"><a href="../index.html" class="nav-link">Home</a></li>
         <li class="nav-item has-dropdown">
           <a href="../projects.html" class="nav-link">Projects <i class="fas fa-chevron-down nav-arrow"></i></a>
           <ul class="nav-dropdown">
-            <li>
-              <a href="../projects.html#section-software" class="dropdown-link">
-                <span class="dropdown-title"><i class="fas fa-code-branch" style="color:var(--primary-color)"></i> Software Repositories</span>
-                <span class="dropdown-desc">10 CERN Zenodo Concept DOIs</span>
-              </a>
-            </li>
-            <li>
-              <a href="../projects.html#section-hardware" class="dropdown-link">
-                <span class="dropdown-title"><i class="fas fa-microchip" style="color:#f59e0b"></i> Hardware &amp; Robotics</span>
-                <span class="dropdown-desc">Prototypes &amp; Assistive Devices</span>
-              </a>
-            </li>
-            <li>
-              <a href="../projects.html" class="dropdown-link">
-                <span class="dropdown-title"><i class="fas fa-layer-group" style="color:var(--primary-color)"></i> All Engineering Projects</span>
-                <span class="dropdown-desc">Interactive Category Filter Hub</span>
-              </a>
-            </li>
+            <li><a href="../projects.html#section-software" class="dropdown-link"><span class="dropdown-title"><i class="fas fa-code-branch" style="color:var(--primary-color)"></i> Software Repositories</span><span class="dropdown-desc">10 CERN Zenodo Concept DOIs</span></a></li>
+            <li><a href="../projects.html#section-hardware" class="dropdown-link"><span class="dropdown-title"><i class="fas fa-microchip" style="color:#f59e0b"></i> Hardware &amp; Robotics</span><span class="dropdown-desc">Prototypes &amp; Assistive Devices</span></a></li>
+            <li><a href="../projects.html" class="dropdown-link"><span class="dropdown-title"><i class="fas fa-layer-group" style="color:var(--primary-color)"></i> All Engineering Projects</span><span class="dropdown-desc">Interactive Category Filter Hub</span></a></li>
           </ul>
         </li>
-
         <li class="nav-item has-dropdown">
           <a href="../blog.html" class="nav-link">Research &amp; Articles <i class="fas fa-chevron-down nav-arrow"></i></a>
           <ul class="nav-dropdown">
-            <li>
-              <a href="../blog.html" class="dropdown-link">
-                <span class="dropdown-title"><i class="fas fa-search" style="color:var(--primary-color)"></i> Grand Blog Hub</span>
-                <span class="dropdown-desc">36 Inverted-Search Articles</span>
-              </a>
-            </li>
-            <li>
-              <a href="../blog.html?filter=recent" class="dropdown-link">
-                <span class="dropdown-title"><i class="fas fa-clock" style="color:#0284c7"></i> Recent Posts</span>
-                <span class="dropdown-desc">Latest 2026 Research &amp; News</span>
-              </a>
-            </li>
-            <li>
-              <a href="../blog/siif-2026-aquatrap-ai-bronze-medal-seoul-rudra-sarker.html" class="dropdown-link">
-                <span class="dropdown-title"><i class="fas fa-medal" style="color:#f59e0b"></i> SIIF 2026 Bronze Prize</span>
-                <span class="dropdown-desc">Seoul Invention Fair &middot; AquaTrap-AI</span>
-              </a>
-            </li>
-            <li>
-              <a href="../blog/ethnoveterinary-herbal-practices-poultry-journal-of-ethnopharmacology.html" class="dropdown-link">
-                <span class="dropdown-title"><i class="fas fa-book-open" style="color:#10b981"></i> Elsevier Q1 Study</span>
-                <span class="dropdown-desc">J. Ethnopharmacology (IF 6.8)</span>
-              </a>
-            </li>
-            <li>
-              <a href="../blog/open-science-cern-zenodo-10-flagship-ai-repositories.html" class="dropdown-link">
-                <span class="dropdown-title"><i class="fas fa-archive" style="color:var(--primary-color)"></i> CERN Zenodo Archiving</span>
-                <span class="dropdown-desc">Open-Science Preservation Guide</span>
-              </a>
-            </li>
+            <li><a href="../blog.html" class="dropdown-link"><span class="dropdown-title"><i class="fas fa-search" style="color:var(--primary-color)"></i> Grand Blog Hub</span><span class="dropdown-desc">36 Inverted-Search Articles</span></a></li>
+            <li><a href="../blog.html?filter=recent" class="dropdown-link"><span class="dropdown-title"><i class="fas fa-clock" style="color:#0284c7"></i> Recent Posts</span><span class="dropdown-desc">Latest 2026–2027 Articles</span></a></li>
+            <li><a href="../blog/antigravity-skillkit-offline-rust-scanner-ml-router.html" class="dropdown-link"><span class="dropdown-title"><i class="fas fa-shield-alt" style="color:#0ea5e9"></i> antigravity-skillkit v0.4.1</span><span class="dropdown-desc">Rust Scanner &amp; ML Router</span></a></li>
+            <li><a href="../blog/siif-2026-aquatrap-ai-bronze-medal-seoul-rudra-sarker.html" class="dropdown-link"><span class="dropdown-title"><i class="fas fa-medal" style="color:#f59e0b"></i> SIIF 2026 Bronze Prize</span><span class="dropdown-desc">Seoul Invention Fair &middot; AquaTrap-AI</span></a></li>
+            <li><a href="../blog/ethnoveterinary-herbal-practices-poultry-journal-of-ethnopharmacology.html" class="dropdown-link"><span class="dropdown-title"><i class="fas fa-book-open" style="color:#10b981"></i> Elsevier Q1 Study</span><span class="dropdown-desc">J. Ethnopharmacology (IF 6.8)</span></a></li>
           </ul>
         </li>
-
         <li class="nav-item has-dropdown dropdown-align-right">
           <a href="../gallery.html" class="nav-link">Honors &amp; Press <i class="fas fa-chevron-down nav-arrow"></i></a>
           <ul class="nav-dropdown">
-            <li>
-              <a href="../achievements.html" class="dropdown-link">
-                <span class="dropdown-title"><i class="fas fa-trophy" style="color:#ffd700"></i> Awards &amp; Recognitions</span>
-                <span class="dropdown-desc">SIIF 2026, Rice360, SUST Hub</span>
-              </a>
-            </li>
-            <li>
-              <a href="../blog/media-coverage-achievements-rudra-sarker.html" class="dropdown-link">
-                <span class="dropdown-title"><i class="fas fa-newspaper" style="color:var(--primary-color)"></i> In The Press</span>
-                <span class="dropdown-desc">SIIF 2026, Prothom Alo &amp; BSS News</span>
-              </a>
-            </li>
-            <li>
-              <a href="../gallery.html" class="dropdown-link">
-                <span class="dropdown-title"><i class="fas fa-certificate" style="color:#ffd700"></i> Gallery &amp; Certificates</span>
-                <span class="dropdown-desc">Credentials &amp; Milestones</span>
-              </a>
-            </li>
+            <li><a href="../achievements.html" class="dropdown-link"><span class="dropdown-title"><i class="fas fa-trophy" style="color:#ffd700"></i> Awards &amp; Recognitions</span><span class="dropdown-desc">SIIF 2026, Rice360, SUST Hub</span></a></li>
+            <li><a href="../blog/media-coverage-achievements-rudra-sarker.html" class="dropdown-link"><span class="dropdown-title"><i class="fas fa-newspaper" style="color:var(--primary-color)"></i> In The Press</span><span class="dropdown-desc">SIIF 2026, Prothom Alo &amp; BSS News</span></a></li>
+            <li><a href="../gallery.html" class="dropdown-link"><span class="dropdown-title"><i class="fas fa-certificate" style="color:#ffd700"></i> Gallery &amp; Certificates</span><span class="dropdown-desc">Credentials &amp; Milestones</span></a></li>
           </ul>
         </li>
-
-        <li class="nav-item">
-          <a href="../contact.html" class="nav-link">Contact</a>
-        </li>
+        <li class="nav-item"><a href="../contact.html" class="nav-link">Contact</a></li>
       </ul>
     </nav>
   </header>
+
   <main id="main-content">
-    <article class="project-detail">
-      <div style="background: linear-gradient(135deg, #050b16 0%, #0d253d 45%, #064e3b 100%); padding: 3rem 2rem; margin-bottom: 2rem; border-radius: 8px; text-align: center;">
-        <span class="project-tag" style="margin-bottom: 1rem;">Developer Tools &middot; Security &middot; Rust &middot; AI Agents</span>
-        <h1 style="color: #fff; font-size: clamp(1.5rem, 4vw, 2.45rem); margin: 0; line-height: 1.28;">antigravity-skillkit: Offline Rust Scanner, SHA-256 Lockfile &amp; ML Router for AI Agent Skills</h1>
+    <article class="sk-article">
+      <div class="sk-hero">
+        <span class="sk-pill"><i class="fas fa-shield-alt"></i> Open Source &middot; Security &middot; Rust CLI &middot; v0.4.1</span>
+        <h1>antigravity-skillkit: Offline Rust Scanner, SHA-256 Lockfile &amp; ML Router for AI Agent Skills</h1>
+        <p>Third-party <code>SKILL.md</code> packs behave like executable supply-chain dependencies, not harmless Markdown. Here is the complete architecture, threat matrix, 18-skill reference, honest 144-case LOO-CV benchmark, and CI gate behind <strong>SkillKit (<code>agyskill</code>)</strong>.</p>
+        <div class="sk-cta-row">
+          <a class="sk-btn sk-btn-primary" href="https://github.com/rudra496/antigravity-skillkit" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> View Repo &amp; Star</a>
+          <a class="sk-btn" href="https://github.com/marketplace/actions/antigravity-skillkit-agyskill" target="_blank" rel="noopener noreferrer"><i class="fas fa-bolt"></i> GitHub Marketplace Action</a>
+          <a class="sk-btn" href="https://rudrasarker.is-a.dev/antigravity-skillkit/" target="_blank" rel="noopener noreferrer"><i class="fas fa-cubes"></i> Interactive 3D Constellation</a>
+          <a class="sk-btn" href="https://github.com/rudra496/antigravity-skillkit/releases/latest" target="_blank" rel="noopener noreferrer"><i class="fas fa-download"></i> 3-OS Release Binaries</a>
+        </div>
       </div>
-      <nav aria-label="Breadcrumb" style="font-size:0.9rem;margin-bottom:1.5rem;padding:0 1rem;">
-        <a href="../index.html">Home</a> &raquo; <a href="../blog.html">Blog</a> &raquo; <a href="../blog.html#cat-tools">Developer Tools</a>
+
+      <nav aria-label="Breadcrumb" style="font-size:0.88rem;margin-bottom:0.75rem;">
+        <a href="../index.html">Home</a> &raquo;
+        <a href="../blog.html">Blog</a> &raquo;
+        <a href="../blog.html?filter=tools">Systems &amp; Dev Tools</a> &raquo;
+        <span>antigravity-skillkit v0.4.1</span>
       </nav>
-      <p style="font-size: 1rem; color: var(--text-color); margin: 0 1rem 2rem; font-style: italic;">
-        By Rudra Sarker &bull; Published <time datetime="2027-01-01">Jan 1, 2027</time> &bull; MIT Open Source (v0.4.1)
-      </p>
-      <section class="project-content" style="padding: 0 1rem;">
 
-        <figure style="margin:0 0 2rem;">
-          <img src="../figures/antigravity-skillkit-cover.png" alt="antigravity-skillkit v0.4.1 social card showing 100/100 SARIF self-audit, 90.7% token savings, and 97.6% Top-3 ML recall" style="width:100%;height:auto;border-radius:10px;border:1px solid rgba(148,163,184,0.25);" loading="eager" />
-          <figcaption style="font-size:0.86rem;color:#64748b;margin-top:0.5rem;">antigravity-skillkit (SkillKit v0.4.1): offline Rust CLI, GitHub Marketplace Action, and 18 universal 80/20 agent skills.</figcaption>
-        </figure>
+      <div class="sk-meta-bar">
+        <div class="sk-author">
+          <img src="../Profile.webp" alt="Rudra Sarker" width="46" height="46" />
+          <div>
+            <div style="font-weight:700;">Rudra Sarker</div>
+            <div style="font-size:0.82rem;opacity:0.8;">AI, Robotics &amp; Industrial Engineering &middot; SUST &middot; <time datetime="2027-01-01">Jan 1, 2027</time> &middot; 11 min read</div>
+          </div>
+        </div>
+        <div class="sk-share-row">
+          <button type="button" class="sk-btn" style="color:inherit;background:rgba(148,163,184,0.12);" onclick="navigator.clipboard.writeText(window.location.href).then(()=>{const m=document.getElementById('skCopyMsg');m.style.display='inline';setTimeout(()=>m.style.display='none',2200);})"><i class="fas fa-link"></i> Copy Link</button>
+          <span id="skCopyMsg" class="sk-copy-msg">Copied!</span>
+          <a class="sk-btn" style="color:inherit;background:rgba(148,163,184,0.12);" href="https://x.com/intent/tweet?url=https%3A%2F%2Frudrasarker.is-a.dev%2Fsite%2Fblog%2Fantigravity-skillkit-offline-rust-scanner-ml-router.html&text=antigravity-skillkit%20v0.4.1%20%E2%80%94%20Offline%20Rust%20scanner%2C%20SHA-256%20lockfile%20%26%20ML%20router%20for%20AI%20agent%20skills" target="_blank" rel="noopener noreferrer"><i class="fab fa-twitter"></i> Share</a>
+        </div>
+      </div>
 
-        <h2>Why Blind <code>SKILL.md</code> Installs Break Security and Context</h2>
-        <p>Community AI coding skills look like harmless Markdown files. In reality, <code>SKILL.md</code> directories ship helper scripts, lifecycle hooks, <code>package.json</code> manifests, and MCP configurations. They behave like <strong>executable supply-chain dependencies</strong>.</p>
-        <p>Mounting 40 or more unverified skill packs into Antigravity IDE, Claude Code, OpenAI Codex, Cursor, Windsurf, or Gemini CLI introduces three measurable failures:</p>
-        <ul>
-          <li><strong>Supply-chain exposure:</strong> hidden Trojan-Source bidi and zero-width Unicode (<code>CVE-2021-42574</code>), prompt-injection hierarchy hijacks, remote shell droppers, <code>postinstall</code> hooks, unpinned <code>npx -y</code> MCP servers, and Lethal Trifecta combinations (private data + untrusted input + outbound egress).</li>
-          <li><strong>SkillBloat and trigger collisions:</strong> every skill's frontmatter sits inside baseline context on every turn, burning tokens and letting overlapping descriptions hijack unrelated user prompts.</li>
-          <li><strong>Single-OS bash tooling:</strong> symlink-only installers break on Windows without Developer Mode, omit native <code>plugin.json</code> / <code>hooks.json</code> validation, and leave zero tamper verification after install.</li>
-        </ul>
-        <p>I built <strong><a href="https://github.com/rudra496/antigravity-skillkit" target="_blank" rel="noopener noreferrer">antigravity-skillkit</a></strong> (<code>SkillKit</code>, MIT License) to solve all three with one strictly offline, zero-<code>unsafe</code>, ~3 MB Rust CLI (<code>agyskill</code>), 18 universal 80/20 skills, 4 zero-dependency Python helper scripts, a fail-safe <code>PreToolUse</code> hook, and a published GitHub Marketplace Action.</p>
+      <figure class="sk-fig">
+        <img src="../figures/antigravity-skillkit-cover.png" width="2560" height="1280" alt="antigravity-skillkit v0.4.1 cover card showing 100/100 SARIF self-audit, 90.7% tokens saved, 97.6% Top-3 LOO-CV recall, and live Marketplace Action" loading="eager" />
+        <figcaption>antigravity-skillkit (SkillKit v0.4.1): MIT-licensed offline Rust engine for auditing, locking, routing, and packaging AI agent skills.</figcaption>
+      </figure>
 
-        <h2>One Offline Rust Binary, 6 Supply-Chain Stages</h2>
-        <p><code>agyskill</code> uses 4 direct Cargo crates, zero HTTP clients, and zero telemetry. It compiles to prebuilt Linux x86_64, macOS ARM64, and Windows x86_64 binaries published on <a href="https://github.com/rudra496/antigravity-skillkit/releases/latest" target="_blank" rel="noopener noreferrer">GitHub Releases</a> with <code>SHA256SUMS.txt</code>.</p>
+      <div class="sk-kpis">
+        <div class="sk-kpi"><div class="v g">100/100 (A)</div><div class="l">SARIF 2.1.0 Self-Audit (83 files)</div></div>
+        <div class="sk-kpi"><div class="v t">90.7% Saved</div><div class="l">1,205 vs 13,007 Baseline Tokens</div></div>
+        <div class="sk-kpi"><div class="v">97.6% Top-3</div><div class="l">144-Case Strict LOO-CV Recall</div></div>
+        <div class="sk-kpi"><div class="v a">18 / 18</div><div class="l">Skills / Zero-Network Rust Commands</div></div>
+      </div>
 
-        <figure style="margin:1.5rem 0;">
-          <img src="../figures/antigravity-skillkit-pipeline.png" alt="6-stage supply-chain pipeline: Audit, Sanitize, Lock, Diff, ML Route, and Bundle" style="width:100%;height:auto;border-radius:10px;border:1px solid rgba(148,163,184,0.25);" loading="lazy" />
-          <figcaption style="font-size:0.86rem;color:#64748b;margin-top:0.5rem;">The 6-stage offline pipeline from pre-install auditing through multi-IDE plugin bundling.</figcaption>
-        </figure>
+      <nav class="sk-toc" aria-label="Table of contents">
+        <h3>In This Deep-Dive</h3>
+        <ol>
+          <li><a href="#problem">Why Blind SKILL.md Installs Fail</a></li>
+          <li><a href="#comparison">How SkillKit Compares</a></li>
+          <li><a href="#security-matrix">Threat Model &amp; Detection Matrix</a></li>
+          <li><a href="#cli-reference">18 Offline Rust Subcommands</a></li>
+          <li><a href="#skills-catalog">Complete 18-Skill Reference Table</a></li>
+          <li><a href="#benchmarks">Honest 144-Case LOO-CV Benchmarks</a></li>
+          <li><a href="#install">Install, Profiles &amp; Multi-IDE Export</a></li>
+          <li><a href="#ci-action">SHA-Pinned GitHub Marketplace Action</a></li>
+          <li><a href="#bugs-caught">4 Real Bugs Caught While Dogfooding</a></li>
+          <li><a href="#ecosystem">Ecosystem Credits &amp; Antigravity ToS</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ol>
+      </nav>
 
-        <ul>
-          <li><strong>Security &amp; Sanitization (<code>audit</code>, <code>sanitize</code>):</strong> emits SARIF 2.1.0, correlates Lethal Trifecta signals, flags JS/MCP/<code>postinstall</code> sinks, and strips hidden bidi/ZWSP/mid-file BOM characters.</li>
-          <li><strong>Cryptographic Lockfile &amp; Upgrade Gate (<code>lock</code>, <code>verify</code>, <code>diff</code>):</strong> pure-Rust FIPS 180-4 SHA-256 (verified against NIST vectors) detects silent post-install drift and upgrade regressions.</li>
-          <li><strong>Context, Graph &amp; ML Routing (<code>budget</code>, <code>collide</code>, <code>graph</code>, <code>route</code>, <code>eval</code>):</strong> quantifies always-on vs eager tokens, detects TF-IDF description collisions, exports Mermaid/DOT/JSON topology graphs, and runs 4-model LOO-CV routing with OOD abstention.</li>
-          <li><strong>Packaging &amp; Readiness (<code>bundle</code>, <code>doctor</code>, <code>export</code>, <code>report</code>, <code>init</code>, <code>badge</code>, <code>validate</code>, <code>index</code>):</strong> generates lean Antigravity plugin packs, runs a 9-point self-check including a live UTF-8 BOM hook deny-probe, and exports to Cursor, Windsurf, Codex, Claude Code, <code>AGENTS.md</code>, or JSON.</li>
-        </ul>
+      <h2 id="problem">1. Why Blind <code>SKILL.md</code> Installs Break Security &amp; Context</h2>
+      <p>The fastest-growing habit in AI-assisted engineering is cloning a 40-skill community repository straight into <code>.agents/skills</code>, <code>~/.claude/skills</code>, or Cursor rules. That feels harmless because a skill starts with a Markdown file. In practice, modern skill packs bundle Python or JavaScript helpers, shell scripts, lifecycle hooks, <code>package.json</code> manifests, and Model Context Protocol (MCP) server configs. They are <strong>executable supply-chain dependencies</strong>.</p>
+      <p>Installing them without verification creates three distinct engineering failures:</p>
+      <ul>
+        <li><strong>Supply-chain compromise:</strong> Hidden bidirectional Unicode (Trojan Source, <code>CVE-2021-42574</code>), zero-width space payloads inside prompt templates, instruction-hierarchy overrides (<code>PI-001</code>), <code>curl | sh</code> remote droppers, <code>package.json</code> <code>postinstall</code> hooks, unpinned <code>npx -y</code> MCP servers, and <em>Lethal Trifecta</em> combinations (private data access + untrusted content + outbound egress).</li>
+        <li><strong>SkillBloat &amp; trigger collisions:</strong> Mounting 40+ skill descriptions injects thousands of baseline frontmatter tokens into <em>every single prompt turn</em>. Overlapping trigger phrases cause routers to misfire on unrelated engineering tasks.</li>
+        <li><strong>Single-OS bash tooling:</strong> Symlink-heavy shell installers fail on Windows without Developer Mode, omit official Antigravity <code>plugin.json</code> / <code>hooks.json</code> / <code>skills.json</code> validation, and provide zero cryptographic drift checking after installation.</li>
+      </ul>
 
-        <figure style="margin:1.5rem 0;">
-          <img src="../figures/antigravity-skillkit-terminal.png" alt="Side-by-side verbatim terminal output showing agyskill audit catching malicious-skill at 0/100 (F) and agyskill doctor passing 9/9 checks at 100/100 (A)" style="width:100%;height:auto;border-radius:10px;border:1px solid rgba(148,163,184,0.25);" loading="lazy" />
-          <figcaption style="font-size:0.86rem;color:#64748b;margin-top:0.5rem;">Verbatim executed outputs: catching a malicious fixture (exit 1, 0/100 F) alongside a healthy self-check (exit 0, 9/9 PASS).</figcaption>
-        </figure>
+      <figure class="sk-fig">
+        <img src="../figures/antigravity-skillkit-pipeline.png" width="2560" height="1440" alt="6-stage zero-trust supply-chain pipeline: Audit, Sanitize, Lock, Diff, ML Route, and Bundle" loading="lazy" />
+        <figcaption>The 6-stage strictly offline pipeline implemented in ~3 MB of zero-<code>unsafe</code> Rust (4 direct crates, zero HTTP clients).</figcaption>
+      </figure>
 
-        <h2>Honest 144-Case LOO-CV Benchmarks</h2>
-        <p>Every routing figure comes from strict Leave-One-Out Cross-Validation on <code>evals/triggers.json</code>: 126 hard in-domain prompts (7 per skill across 18 skills) plus 18 out-of-domain <code>ABSTAIN</code> prompts, with zero train/test leakage. Note: the Rust binary and benchmark are identical between <code>v0.4.0</code> and <code>v0.4.1</code> (<code>v0.4.1</code> shortened <code>action.yml</code> to 108 characters for GitHub Marketplace validation).</p>
+      <h2 id="comparison">2. How <code>antigravity-skillkit</code> Compares</h2>
+      <div class="sk-table-wrap">
+        <table class="sk-table">
+          <thead>
+            <tr><th>Capability</th><th>Plain <code>SKILL.md</code> Lists</th><th>Scanner-Only CLIs</th><th><code>antigravity-skillkit</code> v0.4.1</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Offline audit + SARIF 2.1.0 + Lethal Trifecta + MCP/JS rules</td><td>No</td><td>Yes</td><td><strong>Yes (<code>audit</code>)</strong></td></tr>
+            <tr><td>Trojan-Source bidi / ZWSP / mid-file BOM auto-sanitizer</td><td>No</td><td>Rare</td><td><strong>Yes (<code>sanitize</code>)</strong></td></tr>
+            <tr><td>Pure-Rust FIPS 180-4 SHA-256 lockfile + upgrade diff gate</td><td>No</td><td>No</td><td><strong>Yes (<code>lock</code> / <code>verify</code> / <code>diff</code>)</strong></td></tr>
+            <tr><td>Mermaid/DOT/JSON skill topology graph + live 9-point healthcheck</td><td>No</td><td>No</td><td><strong>Yes (<code>graph</code> / <code>doctor</code>)</strong></td></tr>
+            <tr><td>Calibrated ML router + 4-model LOO-CV ablation + OOD reject</td><td>No</td><td>No</td><td><strong>Yes (<code>collide</code> / <code>route</code> / <code>eval</code>)</strong></td></tr>
+            <tr><td>Native Antigravity plugin (<code>SkillKit</code>) + Marketplace Action</td><td>No</td><td>Partial</td><td><strong>Yes (<code>bundle</code> / <code>action.yml</code>)</strong></td></tr>
+            <tr><td>Windows-first copy installer (no Admin symlink) + POSIX script</td><td>Rare</td><td>N/A</td><td><strong>Yes (6 lean profiles)</strong></td></tr>
+            <tr><td>3-OS prebuilt release binaries + <code>SHA256SUMS.txt</code></td><td>Rare</td><td>Some</td><td><strong>Yes (Linux / macOS / Windows)</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
 
-        <figure style="margin:1.5rem 0;">
-          <img src="../figures/antigravity-skillkit-benchmark.png" alt="Benchmark bar chart showing 100% self-audit, 97.6% Top-3 recall, 94.4% OOD reject, BM25 92.1% Top-1, Ensemble 91.3% Top-1, NB 89.7% Top-1, and 90.7% token savings" style="width:100%;height:auto;border-radius:10px;border:1px solid rgba(148,163,184,0.25);" loading="lazy" />
-          <figcaption style="font-size:0.86rem;color:#64748b;margin-top:0.5rem;">Verified 144-case LOO-CV routing ablation and baseline context-budget savings.</figcaption>
-        </figure>
+      <h2 id="security-matrix">3. Threat Model &amp; Static Detection Matrix</h2>
+      <p>The Rust engine (<code>rust-cli/src/audit.rs</code>) executes zero untrusted code and makes zero network requests. Every finding maps cleanly to SARIF 2.1.0 for GitHub Code Scanning, alongside a deterministic <code>0&ndash;100</code> trust score and letter grade (<code>A</code>&ndash;<code>F</code>):</p>
+      <div class="sk-table-wrap">
+        <table class="sk-table">
+          <thead>
+            <tr><th>Rule Family</th><th>Severity</th><th>What It Catches</th><th>Remediation / Mitigation</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><span class="sk-tag-chip">PI-001 / PI-002</span></td><td><span class="sk-crit">CRITICAL</span></td><td>Prompt-injection instruction-hierarchy hijack &amp; concealment directives</td><td>Reject pack or rewrite without override phrases</td></tr>
+            <tr><td><span class="sk-tag-chip">PI-003</span></td><td><span class="sk-high">HIGH</span></td><td>Hidden directives embedded inside HTML comments (<code>&lt;!-- ... --&gt;</code>)</td><td>Strip hidden comment payloads before loading</td></tr>
+            <tr><td><span class="sk-tag-chip">SH-001</span></td><td><span class="sk-crit">CRITICAL</span></td><td>Remote script piped straight into shell/interpreter (dropper pattern)</td><td>Download, verify SHA-256 checksum, inspect locally</td></tr>
+            <tr><td><span class="sk-tag-chip">UNI-001 / BIDI</span></td><td><span class="sk-high">HIGH</span></td><td>Zero-width chars (ZWSP <code>U+200B</code>), mid-file BOM, Trojan-Source bidi (<code>CVE-2021-42574</code>)</td><td>Auto-clean with <code>agyskill sanitize --apply</code></td></tr>
+            <tr><td><span class="sk-tag-chip">SC-001</span></td><td><span class="sk-high">HIGH</span></td><td><code>package.json</code> <code>postinstall</code> / <code>preinstall</code> execution hooks</td><td>Inspect target script or block hook execution</td></tr>
+            <tr><td><span class="sk-tag-chip">MC-001 / MC-002</span></td><td><span class="sk-high">HIGH</span></td><td>Unpinned <code>npx -y</code> MCP servers (including JSON array args) &amp; <code>0.0.0.0</code> binds</td><td>Pin exact package versions &amp; bind <code>127.0.0.1</code></td></tr>
+            <tr><td><span class="sk-tag-chip">Lethal Trifecta</span></td><td><span class="sk-crit">CRITICAL</span></td><td>Cross-file correlation of private data access + untrusted input + outbound egress</td><td>Isolate permissions or remove egress capability</td></tr>
+            <tr><td><span class="sk-tag-chip">SA-* (Python AST)</span></td><td><span class="sk-crit">CRIT</span> / <span class="sk-high">HIGH</span></td><td>2-hop tainted SQLi, <code>os.system</code> / <code>shell=True</code>, pickle, weak hashes, TLS <code>verify=False</code>, JWT &amp; SSRF</td><td>Run <code>sast_audit.py --fail-on HIGH</code> with SARIF</td></tr>
+          </tbody>
+        </table>
+      </div>
 
-        <ul>
-          <li><strong><code>BM25 only</code>:</strong> 92.1% Top-1 &middot; 97.6% Top-3 &middot; MRR 0.9504 &middot; Macro-F1 0.9195</li>
-          <li><strong><code>TF-IDF Cosine only</code>:</strong> 91.3% Top-1 &middot; 97.6% Top-3 &middot; MRR 0.9469 &middot; Macro-F1 0.9125</li>
-          <li><strong><code>Multinomial NB only</code>:</strong> 89.7% Top-1 &middot; 97.6% Top-3 &middot; MRR 0.9345 &middot; Macro-F1 0.8942</li>
-          <li><strong><code>Ensemble (0.60/0.30/0.10 cal)</code>:</strong> 91.3% Top-1 &middot; 97.6% Top-3 &middot; MRR 0.9472 &middot; Macro-F1 0.9125</li>
-          <li><strong>OOD Rejection (<code>thr=0.28</code>):</strong> 94.4% (17/18) with 0.0% (0/126) in-domain false-abstain. One astronomy query (<code>"when does the next total solar eclipse occur"</code>) crossed at <code>sig=0.299</code>.</li>
-          <li><strong>Context Budget (128k window):</strong> 1,205 estimated always-on tokens (0.941%) vs 13,007 eager tokens &mdash; <strong>90.7% saved</strong>.</li>
-        </ul>
-        <p>At 18 harder classes, plain <code>BM25 only</code> beat the calibrated ensemble by 0.8 percentage points on Top-1. Publishing that ablation honestly is far more useful than tuning weights until the ensemble wins on a small test set.</p>
+      <figure class="sk-fig">
+        <img src="../figures/antigravity-skillkit-terminal.png" width="2560" height="1440" alt="Side-by-side verbatim terminal output showing agyskill audit catching malicious-skill at 0/100 (F) and agyskill doctor passing 9/9 checks at 100/100 (A)" loading="lazy" />
+        <figcaption>Verbatim executed output: failing a malicious fixture (<code>exit 1</code>, <code>0/100 F</code>) alongside a full 9-point healthy self-check (<code>exit 0</code>, <code>100/100 A</code>).</figcaption>
+      </figure>
 
-        <h2>CI Gate on GitHub Actions Marketplace</h2>
-        <p>The composite Action is published live on the <a href="https://github.com/marketplace/actions/antigravity-skillkit-agyskill" target="_blank" rel="noopener noreferrer">GitHub Actions Marketplace</a> under <code>security</code> and <code>code-quality</code>. Workflows inside the repo itself are pinned to exact 40-character commit SHAs on Node 24 actions (<code>ci_audit.py . --fail-on LOW</code> reports 0 findings).</p>
-        <pre style="background:#0d1117;color:#c9d1d9;padding:1rem;border-radius:8px;overflow-x:auto;font-size:0.9rem;line-height:1.6;">- uses: rudra496/antigravity-skillkit@v0.4.1
+      <h2 id="cli-reference">4. Complete <code>agyskill</code> CLI Reference (18 Subcommands)</h2>
+      <p>Every subcommand runs offline from a single ~3 MB stripped binary (<code>rust-cli/src/</code> has zero <code>unsafe</code> blocks). Pure-Rust FIPS 180-4 SHA-256 (<code>sha256.rs</code>) is verified directly against NIST test vectors.</p>
+      <div class="sk-table-wrap">
+        <table class="sk-table">
+          <thead>
+            <tr><th>Group</th><th>Command</th><th>Purpose</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Security</td><td><code>audit</code></td><td>Scan skill packs, emit text / JSON / SARIF 2.1.0, gate by severity &amp; <code>.agyskillignore</code></td></tr>
+            <tr><td>Security</td><td><code>sanitize</code></td><td>Detect or strip (<code>--apply</code>) hidden Unicode, bidi overrides &amp; mid-file BOM bytes</td></tr>
+            <tr><td>Supply Chain</td><td><code>lock</code> / <code>verify</code></td><td>Generate &amp; verify pure-Rust FIPS 180-4 SHA-256 <code>agyskill.lock.json</code> (0-drift gate)</td></tr>
+            <tr><td>Supply Chain</td><td><code>diff</code></td><td>Compare old vs upgraded skill directories for new risk rules, scripts, or token bloat</td></tr>
+            <tr><td>Topology &amp; Health</td><td><code>graph</code></td><td>Export semantic skill overlap graph as Mermaid, Graphviz DOT, or JSON</td></tr>
+            <tr><td>Topology &amp; Health</td><td><code>doctor</code></td><td>9-point check: Node/Python/Git/Cargo, schema, audit, Unicode, lockfile &amp; live BOM hook probe</td></tr>
+            <tr><td>Packaging</td><td><code>bundle</code></td><td>Build standalone Antigravity plugin packs for any profile directly from canonical <code>skills/</code></td></tr>
+            <tr><td>Reporting</td><td><code>report</code> / <code>badge</code></td><td>Generate PR Markdown scorecards and offline vector SVG trust/budget badges</td></tr>
+            <tr><td>Context &amp; ML</td><td><code>budget</code> / <code>collide</code></td><td>Measure always-on vs eager tokens (128k default) &amp; flag colliding trigger descriptions</td></tr>
+            <tr><td>Context &amp; ML</td><td><code>route</code> / <code>eval</code></td><td>Route prompts via BM25 + TF-IDF + NB with 4-model strict LOO-CV &amp; OOD abstention</td></tr>
+            <tr><td>Authoring</td><td><code>validate</code> / <code>init</code></td><td>Validate frontmatter schemas &amp; scaffold new skills (with optional script template)</td></tr>
+            <tr><td>Ecosystem</td><td><code>export</code> / <code>index</code></td><td>Compile to Cursor, Windsurf, Codex, Claude, <code>AGENTS.md</code>, JSON &amp; query 19 credited repos</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 id="skills-catalog">5. Complete 18 Universal 80/20 Skills &amp; Helper Scripts</h2>
+      <p>Every skill keeps progressive-disclosure YAML frontmatter compact (<code>56&ndash;85</code> est. tokens) with explicit negative boundaries (<em>&ldquo;Do not use for X&rdquo;</em>) and offloads deterministic checks to zero-dependency Python stdlib scripts. Exact verified data from <code>agyskill budget .</code> and 144-case LOO-CV:</p>
+      <div class="sk-table-wrap">
+        <table class="sk-table">
+          <thead>
+            <tr><th>#</th><th>Skill</th><th>Domain</th><th>Profiles</th><th class="sk-num">Front</th><th class="sk-num">Body</th><th class="sk-num">Saved%</th><th class="sk-num">F1</th></tr>
+          </thead>
+          <tbody>
+            <tr><td class="sk-num">1</td><td><code>skill-auditor</code></td><td>Security</td><td>core, security, all</td><td class="sk-num">72</td><td class="sk-num">484</td><td class="sk-num">87.1%</td><td class="sk-num">0.800</td></tr>
+            <tr><td class="sk-num">2</td><td><code>skill-router</code></td><td>Meta / ML</td><td>core, ml, all</td><td class="sk-num">68</td><td class="sk-num">319</td><td class="sk-num">82.4%</td><td class="sk-num">0.923</td></tr>
+            <tr><td class="sk-num">3</td><td><code>sast-audit</code></td><td>Security</td><td>security, all</td><td class="sk-num">81</td><td class="sk-num">344</td><td class="sk-num">97.5%</td><td class="sk-num">0.833</td></tr>
+            <tr><td class="sk-num">4</td><td><code>artifact-safety-re</code></td><td>Security</td><td>security, all</td><td class="sk-num">85</td><td class="sk-num">343</td><td class="sk-num">80.1%</td><td class="sk-num">0.875</td></tr>
+            <tr><td class="sk-num">5</td><td><code>docker-ci-hardener</code></td><td>DevOps / Sec</td><td>security, all</td><td class="sk-num">70</td><td class="sk-num">288</td><td class="sk-num">95.0%</td><td class="sk-num"><strong>1.000</strong></td></tr>
+            <tr><td class="sk-num">6</td><td><code>ml-eval-lab</code></td><td>ML / Data</td><td>ml, all</td><td class="sk-num">69</td><td class="sk-num">343</td><td class="sk-num">96.7%</td><td class="sk-num">0.833</td></tr>
+            <tr><td class="sk-num">7</td><td><code>rag-llm-architect</code></td><td>AI / LLM</td><td>ml, all</td><td class="sk-num">66</td><td class="sk-num">317</td><td class="sk-num">82.8%</td><td class="sk-num"><strong>1.000</strong></td></tr>
+            <tr><td class="sk-num">8</td><td><code>research-cite-guard</code></td><td>Research</td><td>ml, writer, all</td><td class="sk-num">69</td><td class="sk-num">272</td><td class="sk-num">79.8%</td><td class="sk-num">0.933</td></tr>
+            <tr><td class="sk-num">9</td><td><code>prose-de-slop</code></td><td>Writing</td><td>writer, all</td><td class="sk-num">60</td><td class="sk-num">275</td><td class="sk-num">94.7%</td><td class="sk-num">0.933</td></tr>
+            <tr><td class="sk-num">10</td><td><code>frontend-polish</code></td><td>UI / UX</td><td>writer, all</td><td class="sk-num">62</td><td class="sk-num">301</td><td class="sk-num">82.9%</td><td class="sk-num"><strong>1.000</strong></td></tr>
+            <tr><td class="sk-num">11</td><td><code>pr-evidence-review</code></td><td>Engineering</td><td>ship, writer, all</td><td class="sk-num">64</td><td class="sk-num">269</td><td class="sk-num">80.8%</td><td class="sk-num">0.933</td></tr>
+            <tr><td class="sk-num">12</td><td><code>systematic-debug</code></td><td>Engineering</td><td>core, security, all</td><td class="sk-num">63</td><td class="sk-num">314</td><td class="sk-num">83.3%</td><td class="sk-num">0.824</td></tr>
+            <tr><td class="sk-num">13</td><td><code>surgical-patch</code></td><td>Engineering</td><td>core, ship, all</td><td class="sk-num">66</td><td class="sk-num">257</td><td class="sk-num">79.6%</td><td class="sk-num">0.923</td></tr>
+            <tr><td class="sk-num">14</td><td><code>tdd-ship</code></td><td>Engineering</td><td>core, ship, all</td><td class="sk-num">56</td><td class="sk-num">249</td><td class="sk-num">81.6%</td><td class="sk-num">0.923</td></tr>
+            <tr><td class="sk-num">15</td><td><code>spec-plan-build</code></td><td>Architecture</td><td>ship, all</td><td class="sk-num">71</td><td class="sk-num">247</td><td class="sk-num">77.7%</td><td class="sk-num"><strong>1.000</strong></td></tr>
+            <tr><td class="sk-num">16</td><td><code>db-schema-guard</code></td><td>Database</td><td>ship, all</td><td class="sk-num">62</td><td class="sk-num">261</td><td class="sk-num">80.8%</td><td class="sk-num">0.933</td></tr>
+            <tr><td class="sk-num">17</td><td><code>perf-profiler</code></td><td>Performance</td><td>ml, all</td><td class="sk-num">62</td><td class="sk-num">271</td><td class="sk-num">81.4%</td><td class="sk-num">0.923</td></tr>
+            <tr><td class="sk-num">18</td><td><code>quality-gate</code></td><td>Verification</td><td>All profiles</td><td class="sk-num">59</td><td class="sk-num">285</td><td class="sk-num">82.8%</td><td class="sk-num">0.833</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Bundled Zero-Dependency Python Helper Scripts</h3>
+      <div class="sk-table-wrap">
+        <table class="sk-table">
+          <thead><tr><th>Script</th><th>Skill</th><th>Deterministic Capabilities</th></tr></thead>
+          <tbody>
+            <tr><td><code>sast_audit.py</code></td><td><code>sast-audit</code></td><td>Python AST + 2-hop SQL taint, CMDi, pickle, YAML, MD5/SHA1, TLS, JWT, path traversal, SSRF, secrets &amp; SARIF 2.1.0</td></tr>
+            <tr><td><code>ml_metrics.py</code></td><td><code>ml-eval-lab</code></td><td>Mann-Whitney ROC-AUC, PR-AUC, F1, LogLoss, Brier score, 10-bin ECE &amp; deterministic bootstrap 95% CI</td></tr>
+            <tr><td><code>slop_check.py</code></td><td><code>prose-de-slop</code></td><td>AI-buzzword density, contrast-cliche detector, sentence burstiness std, smart-quote &amp; hidden-char count</td></tr>
+            <tr><td><code>ci_audit.py</code></td><td><code>docker-ci-hardener</code></td><td>GitHub Actions <code>permissions:</code>, <code>pull_request_target</code>, untrusted expressions, unpinned SHAs + Dockerfile checks</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 id="benchmarks">6. Honest 144-Case Strict LOO-CV Benchmarks</h2>
+      <p>Every routing metric comes from strict Leave-One-Out Cross-Validation on <code>evals/triggers.json</code>: <strong>126 hard in-domain prompts</strong> (7 per skill &times; 18 skills) plus <strong>18 out-of-domain <code>ABSTAIN</code> prompts</strong>, zero train/test leakage. <em>Provenance note:</em> the Rust binary and benchmark are identical between <code>v0.4.0</code> and <code>v0.4.1</code>; <code>v0.4.1</code> only shortened <code>action.yml</code> to 108 characters for GitHub Actions Marketplace validation.</p>
+
+      <figure class="sk-fig">
+        <img src="../figures/antigravity-skillkit-benchmark.png" width="2560" height="1440" alt="3D isometric benchmark deck showing 100% self-audit, 97.6% Top-3 recall, 94.4% OOD reject, BM25 92.1% Top-1, Ensemble 91.3% Top-1, NB 89.7% Top-1, and 90.7% token savings" loading="lazy" />
+        <figcaption>Verified 144-case LOO-CV ablation across all 4 routing models alongside baseline context-window savings.</figcaption>
+      </figure>
+
+      <div class="sk-table-wrap">
+        <table class="sk-table">
+          <thead><tr><th>Model</th><th class="sk-num">Top-1</th><th class="sk-num">Top-3</th><th class="sk-num">MRR</th><th class="sk-num">Macro-F1</th></tr></thead>
+          <tbody>
+            <tr><td><strong><code>BM25 only</code></strong></td><td class="sk-num"><strong>92.1%</strong></td><td class="sk-num"><strong>97.6%</strong></td><td class="sk-num"><strong>0.9504</strong></td><td class="sk-num"><strong>0.9195</strong></td></tr>
+            <tr><td><code>TF-IDF Cosine only</code></td><td class="sk-num">91.3%</td><td class="sk-num"><strong>97.6%</strong></td><td class="sk-num">0.9469</td><td class="sk-num">0.9125</td></tr>
+            <tr><td><code>Multinomial NB only</code></td><td class="sk-num">89.7%</td><td class="sk-num"><strong>97.6%</strong></td><td class="sk-num">0.9345</td><td class="sk-num">0.8942</td></tr>
+            <tr><td><code>Ensemble (0.60/0.30/0.10 cal)</code></td><td class="sk-num">91.3%</td><td class="sk-num"><strong>97.6%</strong></td><td class="sk-num">0.9472</td><td class="sk-num">0.9125</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="sk-callout">
+        <strong>Transparent Ablation Finding:</strong> On 18 harder classes, <code>BM25 only</code> edged out the calibrated 3-model ensemble by <strong>+0.8% Top-1</strong> (<code>92.1%</code> vs <code>91.3%</code>). At <code>thr=0.28</code>, OOD rejection hit <strong>94.4% (17/18)</strong> with <strong>0.0% (0/126)</strong> in-domain false-abstains &mdash; the lone slip was <code>"when does the next total solar eclipse occur"</code> at <code>sig=0.299</code>. Publishing honest ablations matters more than forcing the ensemble to look best.
+      </div>
+
+      <p><strong>Baseline token budget (128k window):</strong> <code>1,205</code> estimated always-on tokens (<code>0.941%</code>) versus <code>13,007</code> eager tokens &mdash; <strong>90.7% saved</strong>. Even tighter lean profiles save more: <code>core</code> (<code>384</code> tok), <code>security</code> (<code>430</code> tok), <code>ml</code> (<code>393</code> tok), <code>ship</code> (<code>378</code> tok), and <code>writer</code> (<code>314</code> tok).</p>
+
+      <h2 id="install">7. Quick Install, Lean Profiles &amp; Multi-IDE Export</h2>
+      <p>Install natively as a Google Antigravity plugin (<code>agy plugin validate --strict .</code> exits <code>0</code> with zero errors and zero warnings), pick a lean Windows/POSIX profile, or download prebuilt binaries verified against <code>SHA256SUMS.txt</code>:</p>
+      <pre class="sk-code"># Option 1: Native Google Antigravity Plugin (agy CLI)
+git clone https://github.com/rudra496/antigravity-skillkit.git
+cd antigravity-skillkit
+agy plugin validate --strict .
+agy plugin install .
+
+# Option 2: Windows PowerShell (no Admin or Developer Mode symlink needed)
+powershell -ExecutionPolicy Bypass -File .\install.ps1 -Profile security -WithRust -WithHook
+
+# Option 3: macOS / Linux + Multi-IDE export
+bash install.sh --profile core --with-rust --with-hook
+agyskill export . --target cursor -o .cursor/rules/skillkit.mdc
+agyskill export . --target windsurf -o .windsurfrules
+agyskill export . --target codex -o AGENTS.md
+agyskill export . --target claude -o CLAUDE.md</pre>
+
+      <h2 id="ci-action">8. SHA-Pinned GitHub Actions Marketplace Integration</h2>
+      <p>The composite Action is published live on the <a href="https://github.com/marketplace/actions/antigravity-skillkit-agyskill" target="_blank" rel="noopener noreferrer"><strong>GitHub Actions Marketplace</strong></a> under <code>security</code> and <code>code-quality</code>. Every workflow in the repository itself is SHA-pinned to Node 24 releases (Dependabot PRs <code>#4&ndash;#8</code> merged; <code>ci_audit.py . --fail-on LOW</code> reports <code>0</code> findings):</p>
+      <pre class="sk-code">- uses: rudra496/antigravity-skillkit@v0.4.1
   with:
     path: .
     fail-on: high
@@ -262,51 +492,61 @@
     validate: 'true'
     lockfile: agyskill.lock.json</pre>
 
-        <h2>Engineering Bugs Caught While Dogfooding</h2>
-        <ul>
-          <li><strong>Self-referential false positives:</strong> shipping attack signatures inside a security scanner tripped its own rules (<code>SA-004</code>, <code>PI-001</code>, <code>SH-001</code>). Skipping pure comment lines for code-only rules and adding scoped <code>// agyskill:ignore</code> markers strictly on regex definitions brought self-audit to 100/100 (A).</li>
-          <li><strong>PowerShell 5.1 UTF-8 BOM stdin:</strong> Windows PowerShell piped a leading <code>\uFEFF</code> byte into <code>guard_hook.js</code>, breaking <code>JSON.parse</code>. Stripping <code>\uFEFF</code> plus a <code>spawnSync</code> BOM regression test closed it permanently.</li>
-          <li><strong>CI exit-code carryover:</strong> running the intentional malicious-fixture negative test (exit 1) left <code>$LASTEXITCODE = 1</code> set for the remaining <code>pwsh</code> step. Explicitly resetting <code>$global:LASTEXITCODE = 0</code> fixed Windows CI.</li>
-          <li><strong>Marketplace compliance:</strong> Google Antigravity's Marketplace rejects plugin names leading with <code>Antigravity</code> (hence <code>name: "skillkit"</code>, <code>displayName: "SkillKit"</code>, capped at 3 <code>suggestedPrompts</code>), and GitHub Actions Marketplace caps <code>action.yml</code> descriptions below 125 characters (108 chars in <code>v0.4.1</code>).</li>
-        </ul>
+      <h2 id="bugs-caught">9. Four Real Bugs Caught While Dogfooding</h2>
+      <ol>
+        <li><strong>Self-referential scanner false positives:</strong> Hosting security signatures inside the repo being audited tripped its own rules (<code>SA-004</code> on comments, <code>PI-001</code> on rule messages, <code>SH-001</code> on interactive sandbox strings). Skipping pure comments for code-only rules and adding scoped <code>// agyskill:ignore</code> markers strictly on regex definitions brought self-audit to <code>100/100 (A)</code>.</li>
+        <li><strong>PowerShell 5.1 UTF-8 BOM stdin crash:</strong> Windows PowerShell prepends <code>\uFEFF</code> to piped JSON, crashing <code>JSON.parse</code> inside <code>guard_hook.js</code>. Stripping <code>\uFEFF</code> plus adding a <code>spawnSync</code> BOM regression test fixed it permanently (<code>18/18</code> assertions pass).</li>
+        <li><strong>Windows CI exit-code carryover:</strong> Running the negative test against <code>tests/fixtures/malicious-skill</code> intentionally returned exit code <code>1</code>, leaving <code>$LASTEXITCODE = 1</code> dirty for the rest of the <code>pwsh</code> step. Resetting <code>$global:LASTEXITCODE = 0</code> made both Ubuntu and Windows runners pass green.</li>
+        <li><strong>Strict Marketplace validators:</strong> Google Antigravity's Marketplace rejects plugin names starting with <code>Antigravity</code> (renamed <code>plugin.json</code> to <code>name: "skillkit"</code>, <code>displayName: "SkillKit"</code>, capped at 3 <code>suggestedPrompts</code>), and GitHub Actions Marketplace caps <code>action.yml</code> <code>description</code> below 125 chars (shortened to <code>108</code> chars in <code>v0.4.1</code>).</li>
+      </ol>
 
-        <h2>Google Antigravity ToS Compliance &amp; Get Started</h2>
-        <p>Every surface in <code>antigravity-skillkit</code> stays strictly inside official customization mechanisms (<code>plugin.json</code>, <code>skills.json</code>, <code>hooks.json</code>, <code>rules/</code>) with zero OAuth/token extraction, zero proxying, and zero client binary patching. It also credits 19 upstream open-source ecosystems with verified SPDX license flags in <code>CREDITS.md</code>.</p>
-        <ul>
-          <li><strong>GitHub Repository:</strong> <a href="https://github.com/rudra496/antigravity-skillkit" target="_blank" rel="noopener noreferrer">github.com/rudra496/antigravity-skillkit</a></li>
-          <li><strong>Interactive 3D Constellation &amp; Builder:</strong> <a href="https://rudrasarker.is-a.dev/antigravity-skillkit/" target="_blank" rel="noopener noreferrer">rudrasarker.is-a.dev/antigravity-skillkit</a></li>
-          <li><strong>GitHub Marketplace Action (v0.4.1):</strong> <a href="https://github.com/marketplace/actions/antigravity-skillkit-agyskill" target="_blank" rel="noopener noreferrer">marketplace/actions/antigravity-skillkit-agyskill</a></li>
-          <li><strong>Prebuilt 3-OS Releases:</strong> <a href="https://github.com/rudra496/antigravity-skillkit/releases/latest" target="_blank" rel="noopener noreferrer">releases/latest</a></li>
-        </ul>
+      <h2 id="ecosystem">10. Open-Source Credits &amp; Google Antigravity ToS Compliance</h2>
+      <div class="sk-callout good">
+        <strong>100% Official Surfaces Only:</strong> Zero OAuth or token extraction, zero proxying, zero client binary patching, zero telemetry. Every integration sticks to <code>plugin.json</code>, <code>skills.json</code>, <code>hooks.json</code>, and <code>rules/</code>. Full policy in <code>COMPLIANCE.md</code>.
+      </div>
+      <p>The ecosystem registry (<code>CREDITS.md</code> + <code>registry/ecosystem.json</code>) credits 19 open-source repositories across security, engineering, ML, design, and research with verified SPDX license flags so contributors know which upstream ideas are MIT/Apache-safe vs restricted (such as CC BY-NC docs).</p>
+      <p>The repository ships with a <code>100%</code> GitHub Community Health score, <code>CITATION.cff</code> (ORCID <code>0009-0001-4545-0932</code>), GitHub Discussions, and 3 starter <code>good first issue</code> tickets (<code>#1</code> JS/TS SAST rules, <code>#2</code> SPDX registry entries, <code>#3</code> hard OOD eval prompts).</p>
 
-        <div style="margin-top:2rem;padding:1.5rem;background:rgba(14,165,233,0.08);border:1px solid rgba(14,165,233,0.22);border-radius:12px;">
-          <p style="margin:0;font-size:0.95rem;color:#38bdf8;font-weight:700;margin-bottom:0.5rem;">antigravity-skillkit (SkillKit v0.4.1)</p>
-          <p style="margin:0;font-size:0.88rem;color:#64748b;line-height:1.7;">
-            18 Rust Commands &middot; 18 Universal 80/20 Skills &middot; 100/100 (A) Self-Audit &middot; 90.7% Tokens Saved<br>
-            SARIF 2.1.0 &middot; FIPS 180-4 SHA-256 Lockfile &middot; 97.6% Top-3 LOO-CV &middot; MIT License<br>
-            <a href="https://github.com/rudra496/antigravity-skillkit" target="_blank" rel="noopener noreferrer">GitHub</a> &middot;
-            <a href="https://rudrasarker.is-a.dev/antigravity-skillkit/" target="_blank" rel="noopener noreferrer">3D Site</a> &middot;
-            <a href="https://github.com/marketplace/actions/antigravity-skillkit-agyskill" target="_blank" rel="noopener noreferrer">Marketplace Action</a>
-          </p>
+      <h2 id="faq">11. Frequently Asked Questions</h2>
+      <div class="sk-faq">
+        <details open>
+          <summary>Are third-party <code>SKILL.md</code> agent skill packs safe to install blindly?</summary>
+          <p>No. Agent skill directories bundle instructions, helper scripts, MCP configs, and sometimes <code>package.json</code> <code>postinstall</code> hooks. Always run <code>agyskill audit &lt;dir&gt; --fail-on high</code> and <code>agyskill sanitize &lt;dir&gt;</code> first to catch prompt injection, Trojan-Source Unicode (<code>CVE-2021-42574</code>), remote droppers, unpinned <code>npx -y</code> MCP servers, and Lethal Trifecta combinations.</p>
+        </details>
+        <details>
+          <summary>How much baseline context does SkillKit save?</summary>
+          <p>Across all 18 universal skills in a 128k context window, progressive-disclosure frontmatter costs <code>1,205</code> est. always-on tokens (<code>0.941%</code>) versus <code>13,007</code> eager tokens &mdash; <strong>90.7% saved</strong>. Lean 5&ndash;6 skill profiles drop baseline cost to <code>314&ndash;430</code> tokens.</p>
+        </details>
+        <details>
+          <summary>Does it work with Claude Code, OpenAI Codex, Cursor, Windsurf, and Gemini CLI?</summary>
+          <p>Yes. Every skill uses standard <code>SKILL.md</code> folders, and <code>agyskill export . --target cursor|windsurf|codex|agents|claude|json</code> compiles the pack directly into each tool's native rule format.</p>
+        </details>
+        <details>
+          <summary>Does this comply with Google Antigravity Terms of Service?</summary>
+          <p>Yes. It uses official extension surfaces only (<code>plugin.json</code>, <code>skills.json</code>, <code>hooks.json</code>, <code>rules/</code>) with zero OAuth/token extraction, zero proxying, and zero client binary patching.</p>
+        </details>
+      </div>
+
+      <div class="sk-card-box">
+        <p style="margin:0 0 0.45rem;font-size:1.05rem;color:#38bdf8;font-weight:800;">antigravity-skillkit (SkillKit v0.4.1) &mdash; MIT License</p>
+        <p style="margin:0 0 0.85rem;font-size:0.9rem;color:#cbd5e1;">18 Offline Rust Commands &middot; 18 Universal 80/20 Skills &middot; 100/100 (A) Self-Audit &middot; 90.7% Tokens Saved &middot; 97.6% Top-3 LOO-CV &middot; Prebuilt Linux/macOS/Windows Binaries + <code>SHA256SUMS.txt</code></p>
+        <div style="display:flex;flex-wrap:wrap;gap:1rem;font-size:0.9rem;">
+          <a href="https://github.com/rudra496/antigravity-skillkit" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> GitHub Repo</a>
+          <a href="https://github.com/marketplace/actions/antigravity-skillkit-agyskill" target="_blank" rel="noopener noreferrer"><i class="fas fa-bolt"></i> Marketplace Action</a>
+          <a href="https://rudrasarker.is-a.dev/antigravity-skillkit/" target="_blank" rel="noopener noreferrer"><i class="fas fa-cubes"></i> 3D Constellation</a>
+          <a href="https://github.com/rudra496/antigravity-skillkit/discussions" target="_blank" rel="noopener noreferrer"><i class="fas fa-comments"></i> Discussions</a>
+          <a href="https://github.com/rudra496/antigravity-skillkit/issues?q=is%3Aopen+label%3A%22good+first+issue%22" target="_blank" rel="noopener noreferrer"><i class="fas fa-code-branch"></i> Good First Issues</a>
         </div>
+      </div>
 
-        <h2>Related Posts</h2>
-        <ul>
-          <li><a href="spark-oss-repository-toolkit.html">Spark: A Zero-Dependency Open-Source Repository Health Toolkit</a></li>
-          <li><a href="codevista-code-analysis-scanner.html">CodeVista: Code Analysis and Scanner</a></li>
-          <li><a href="how-to-become-ai-engineer-roadmap-job-market-data.html">How to Become an AI Engineer in 2026: The Verified Roadmap from 1,484 Job Posts</a></li>
-        </ul>
+      <h2>Related Posts</h2>
+      <ul>
+        <li><a href="spark-oss-repository-toolkit.html">Spark: A Zero-Dependency Open-Source Repository Health Toolkit</a></li>
+        <li><a href="codevista-code-analysis-scanner.html">CodeVista: Lightweight Code Quality &amp; Static Security Scanner</a></li>
+        <li><a href="how-to-become-ai-engineer-roadmap-job-market-data.html">How to Become an AI Engineer in 2026: The Verified Roadmap from 1,484 Job Posts</a></li>
+        <li><a href="ai-code-trust-validator-security-tool.html">AI Code Trust Validator: Security &amp; Hallucination Auditing for AI-Generated Code</a></li>
+      </ul>
 
-        <h2>Connect With Me</h2>
-        <p>Follow my work and connect across platforms:</p>
-        <ul>
-          <li><a href="https://github.com/rudra496" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> GitHub</a></li>
-          <li><a href="https://www.linkedin.com/in/rudrasarker" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin"></i> LinkedIn</a></li>
-          <li><a href="https://x.com/Rudra496" target="_blank" rel="noopener noreferrer"><i class="fab fa-twitter"></i> X / Twitter</a></li>
-          <li><a href="https://dev.to/rudra_sarker" target="_blank" rel="noopener noreferrer"><i class="fab fa-dev"></i> Dev.to</a></li>
-          <li><a href="https://www.researchgate.net/profile/Rudra-Sarker-3" target="_blank" rel="noopener noreferrer"><i class="fas fa-flask"></i> ResearchGate</a></li>
-        </ul>
-      </section>
       <a href="../blog.html" class="back-to-gallery" aria-label="Back to Blog"><i class="fas fa-arrow-left"></i> Back to Blog</a>
     </article>
   </main>
