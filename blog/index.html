@@ -1182,6 +1182,201 @@
 .search-active-banner { display:none; max-width:1200px; margin:0 auto 1.25rem; padding:0.75rem 1rem; border-radius:10px; background:rgba(14,165,233,0.1); border:1px solid rgba(14,165,233,0.35); color:var(--heading-color); font-size:0.92rem; font-weight:600; justify-content:space-between; align-items:center; gap:0.75rem; flex-wrap:wrap; }
 .search-active-banner button { background:transparent; border:1px solid rgba(14,165,233,0.5); color:#0284c7; padding:0.28rem 0.7rem; border-radius:6px; font-weight:700; cursor:pointer; }
 
+
+/* === v2 Polish: High-Contrast Light & Dark Mode + Animated CTA Buttons + Clean Section Flow === */
+@keyframes cardCtaSweep {
+  0%   { transform: translateX(-105%); }
+  60%  { transform: translateX(105%); }
+  100% { transform: translateX(105%); }
+}
+
+/* Balanced 5-card Spotlight layout (1 hero-wide + 2x2 grid on desktop) */
+.spotlight-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+}
+.spotlight-card[data-spotlight="skillkit"] {
+  grid-column: 1 / -1;
+}
+@media (max-width: 780px) {
+  .spotlight-grid { grid-template-columns: 1fr !important; }
+  .spotlight-card[data-spotlight="skillkit"] { grid-column: auto; }
+}
+
+/* Fix Spotlight inline light-on-dark colors so BOTH dark AND light modes stay razor-sharp */
+.spotlight-card.sp-skillkit {
+  background: linear-gradient(135deg, #050b16 0%, #0d253d 55%, #064e3b 100%) !important;
+  border: 1.5px solid rgba(56, 189, 248, 0.65) !important;
+  box-shadow: 0 12px 32px rgba(2, 132, 199, 0.22) !important;
+}
+.spotlight-card.sp-siif {
+  background: linear-gradient(145deg, #0f172a 0%, #1e3a8a 100%) !important;
+  border: 1.5px solid rgba(245, 158, 11, 0.6) !important;
+  box-shadow: 0 12px 32px rgba(2, 132, 199, 0.2) !important;
+}
+.spotlight-card.sp-roadmap {
+  background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 100%) !important;
+  border: 1.5px solid rgba(129, 140, 248, 0.55) !important;
+  box-shadow: 0 12px 30px rgba(30, 27, 75, 0.35) !important;
+}
+.spotlight-card.sp-skillkit .spotlight-tag { color: #7dd3fc !important; border-color: rgba(56,189,248,0.5) !important; background: rgba(56,189,248,0.12) !important; }
+.spotlight-card.sp-siif .spotlight-tag { color: #fde68a !important; border-color: rgba(245,158,11,0.5) !important; background: rgba(245,158,11,0.14) !important; }
+.spotlight-card.sp-roadmap .spotlight-tag { color: #c7d2fe !important; border-color: rgba(129,140,248,0.5) !important; background: rgba(129,140,248,0.14) !important; }
+.spotlight-card.sp-skillkit h3, .spotlight-card.sp-siif h3, .spotlight-card.sp-roadmap h3 { color: #ffffff !important; }
+.spotlight-card.sp-skillkit .card-excerpt-text, .spotlight-card.sp-siif .card-excerpt-text, .spotlight-card.sp-roadmap .card-excerpt-text { color: #e2e8f0 !important; }
+.spotlight-card.sp-skillkit .card-meta-row, .spotlight-card.sp-siif .card-meta-row, .spotlight-card.sp-roadmap .card-meta-row { color: #cbd5e1 !important; }
+
+/* Explicit HIGH-CONTRAST Light Mode overrides for ALL 5 Spotlight cards */
+[data-theme="light"] .spotlight-card.sp-skillkit {
+  background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 52%, #ecfdf5 100%) !important;
+  border: 1.5px solid #0284c7 !important;
+  box-shadow: 0 8px 24px rgba(2, 132, 199, 0.12) !important;
+}
+[data-theme="light"] .spotlight-card.sp-siif {
+  background: linear-gradient(145deg, #fffbeb 0%, #fff7ed 100%) !important;
+  border: 1.5px solid #d97706 !important;
+  box-shadow: 0 8px 24px rgba(217, 119, 6, 0.1) !important;
+}
+[data-theme="light"] .spotlight-card.sp-roadmap {
+  background: linear-gradient(135deg, #eef2ff 0%, #f5f3ff 100%) !important;
+  border: 1.5px solid #6366f1 !important;
+  box-shadow: 0 8px 24px rgba(99, 102, 241, 0.1) !important;
+}
+[data-theme="light"] .spotlight-card.sp-skillkit .spotlight-tag { color: #0369a1 !important; background: rgba(2,132,199,0.12) !important; border-color: rgba(2,132,199,0.45) !important; }
+[data-theme="light"] .spotlight-card.sp-siif .spotlight-tag { color: #92400e !important; background: rgba(217,119,6,0.12) !important; border-color: rgba(217,119,6,0.45) !important; }
+[data-theme="light"] .spotlight-card.sp-roadmap .spotlight-tag { color: #3730a3 !important; background: rgba(99,102,241,0.12) !important; border-color: rgba(99,102,241,0.45) !important; }
+[data-theme="light"] .spotlight-card .spotlight-tag { color: #0f172a !important; font-weight: 700 !important; }
+[data-theme="light"] .spotlight-card.spotlight-zenodo .spotlight-tag { color: #0369a1 !important; }
+[data-theme="light"] .spotlight-card.spotlight-q1 .spotlight-tag { color: #065f46 !important; }
+[data-theme="light"] .spotlight-card h3 { color: #020617 !important; }
+[data-theme="light"] .spotlight-card .card-excerpt-text { color: #1e293b !important; }
+[data-theme="light"] .spotlight-card .card-meta-row { color: #334155 !important; font-weight: 600 !important; }
+[data-theme="light"] .spotlight-card.sp-skillkit .card-badge { background: #dcfce7 !important; color: #166534 !important; border: 1.5px solid #16a34a !important; }
+[data-theme="light"] .spotlight-card.sp-roadmap .card-badge { background: #e0e7ff !important; color: #3730a3 !important; border: 1.5px solid #6366f1 !important; }
+
+/* Extra light-mode text fixes so NO muted/invisible text exists anywhere */
+[data-theme="light"] .topic-explorer-section span,
+[data-theme="light"] .search-hints-row span,
+[data-theme="light"] .grand-search-header span {
+  color: #334155 !important;
+}
+[data-theme="light"] .grand-search-stats { color: #0369a1 !important; }
+[data-theme="light"] .search-hints-row kbd {
+  background: #e2e8f0 !important;
+  border-color: #94a3b8 !important;
+  color: #0f172a !important;
+}
+[data-theme="light"] .grand-search-input::placeholder { color: #475569 !important; opacity: 1 !important; }
+[data-theme="light"] .search-active-banner {
+  background: #e0f2fe !important;
+  border-color: #0284c7 !important;
+  color: #0f172a !important;
+}
+[data-theme="light"] .search-active-banner button {
+  background: #ffffff !important;
+  border-color: #0284c7 !important;
+  color: #0369a1 !important;
+}
+[data-theme="light"] .no-results-box h3 { color: #020617 !important; }
+[data-theme="light"] .no-results-box p { color: #334155 !important; }
+[data-theme="light"] .topic-btn-count { color: #0369a1 !important; }
+[data-theme="light"] .blog-hub-subtitle { color: #1e293b !important; }
+
+/* LARGER, UNMISTAKABLY CLICKABLE CTA BUTTON WITH ANIMATED LINE ACROSS ALL CARDS */
+.card-action-link {
+  position: relative;
+  overflow: hidden;
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  gap: 0.48rem;
+  width: fit-content;
+  margin-top: 0.35rem;
+  padding: 0.66rem 1.18rem !important;
+  border-radius: 10px !important;
+  font-size: 0.96rem !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.01em;
+  text-decoration: none !important;
+  color: #7dd3fc !important;
+  background: rgba(56, 189, 248, 0.12) !important;
+  border: 1.5px solid rgba(56, 189, 248, 0.48) !important;
+  transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease !important;
+}
+.card-action-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 3px;
+  background: linear-gradient(90deg, transparent 0%, #38bdf8 30%, #22d3ee 55%, #34d399 80%, transparent 100%);
+  transform: translateX(-105%);
+  animation: cardCtaSweep 2.8s ease-in-out infinite;
+  pointer-events: none;
+}
+.card-action-link:hover,
+.card-action-link:focus-visible {
+  background: linear-gradient(90deg, #0284c7, #0d9488) !important;
+  border-color: #38bdf8 !important;
+  color: #ffffff !important;
+  transform: translateX(4px) translateY(-1px);
+  box-shadow: 0 8px 20px rgba(2, 132, 199, 0.32) !important;
+  outline: none;
+}
+.card-action-link:hover::after,
+.card-action-link:focus-visible::after {
+  animation: none;
+  transform: translateX(0);
+  background: linear-gradient(90deg, #7dd3fc, #34d399);
+}
+
+/* Light-mode CTA button — high WCAG contrast (>= 5.5:1) */
+[data-theme="light"] .card-action-link {
+  color: #0369a1 !important;
+  background: #e0f2fe !important;
+  border: 1.5px solid #0284c7 !important;
+}
+[data-theme="light"] .card-action-link::after {
+  background: linear-gradient(90deg, transparent 0%, #0284c7 30%, #0d9488 65%, transparent 100%);
+}
+[data-theme="light"] .card-action-link:hover,
+[data-theme="light"] .card-action-link:focus-visible {
+  color: #ffffff !important;
+  background: linear-gradient(90deg, #0369a1, #0f766e) !important;
+  border-color: #0369a1 !important;
+  box-shadow: 0 8px 20px rgba(3, 105, 161, 0.28) !important;
+}
+
+/* Spotlight card flavor accents on CTA (both themes readable) */
+.spotlight-card.sp-siif .card-action-link { color: #fde68a !important; background: rgba(245,158,11,0.16) !important; border-color: rgba(245,158,11,0.55) !important; }
+[data-theme="light"] .spotlight-card.sp-siif .card-action-link { color: #92400e !important; background: #fef3c7 !important; border-color: #d97706 !important; }
+[data-theme="light"] .spotlight-card.sp-siif .card-action-link:hover { color: #ffffff !important; background: linear-gradient(90deg, #b45309, #d97706) !important; border-color: #b45309 !important; }
+[data-theme="light"] .spotlight-card.sp-roadmap .card-action-link { color: #3730a3 !important; background: #e0e7ff !important; border-color: #6366f1 !important; }
+[data-theme="light"] .spotlight-card.sp-roadmap .card-action-link:hover { color: #ffffff !important; background: linear-gradient(90deg, #4338ca, #6366f1) !important; border-color: #4338ca !important; }
+[data-theme="light"] .spotlight-card.spotlight-q1 .card-action-link { color: #065f46 !important; background: #d1fae5 !important; border-color: #059669 !important; }
+[data-theme="light"] .spotlight-card.spotlight-q1 .card-action-link:hover { color: #ffffff !important; background: linear-gradient(90deg, #047857, #059669) !important; border-color: #047857 !important; }
+
+/* Section Organization Polish (clean dividers, anchor clearance, Back-to-Top link) */
+.blog-category-section, #sec-recent-feed, #search-active-banner { scroll-margin-top: 90px; }
+.blog-category-section { border-top: 1px solid rgba(148, 163, 184, 0.22); padding-top: 2rem; margin-top: 2.5rem; }
+.category-heading-wrap { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 0.75rem; margin-bottom: 1.25rem; }
+.category-heading-left { flex: 1; min-width: 240px; }
+.sec-top-link { display: inline-flex; align-items: center; gap: 0.35rem; font-size: 0.84rem; font-weight: 700; padding: 0.36rem 0.75rem; border-radius: 8px; text-decoration: none; color: #7dd3fc; border: 1px solid rgba(56,189,248,0.35); background: rgba(56,189,248,0.08); white-space: nowrap; }
+.sec-top-link:hover { border-color: #38bdf8; background: rgba(56,189,248,0.18); }
+[data-theme="light"] .sec-top-link { color: #0369a1 !important; border-color: #93c5fd !important; background: #f0f9ff !important; }
+[data-theme="light"] .sec-top-link:hover { background: #e0f2fe !important; border-color: #0284c7 !important; }
+
+/* Subtle search-button visibility boost in light mode */
+[data-theme="light"] .search-submit-btn {
+  background: linear-gradient(90deg, #0369a1, #0f766e) !important;
+  color: #ffffff !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card-action-link::after { animation: none !important; transform: translateX(0) !important; }
+  .card-action-link { transition: none !important; }
+}
+
 </style>
 
   <link rel="alternate" type="application/rss+xml" title="Rudra Sarker Research &amp; Engineering Feed" href="https://rudrasarker.is-a.dev/site/feed.xml" />
@@ -1238,7 +1433,7 @@
 
       
       <!-- 🔍 TOP GRAND SEARCH BAR SECTION (Full-Text Indexed) -->
-      <section class="top-search-section reveal" aria-label="Global Research Search">
+      <section id="top-search-anchor" class="top-search-section reveal" aria-label="Global Research Search">
         <div class="grand-search-container">
           <div class="grand-search-header">
             <h2 class="grand-search-title">
@@ -1289,47 +1484,47 @@
 
       <!-- ⭐ Featured Research Spotlights (Newest First) -->
       <div class="spotlight-grid reveal">
-        <div class="spotlight-card" data-spotlight="skillkit" style="background: linear-gradient(145deg, rgba(5, 11, 22, 0.97), rgba(13, 37, 61, 0.94)); border: 1.5px solid rgba(56, 189, 248, 0.65); box-shadow: 0 12px 32px rgba(2,132,199,0.24);">
+        <div class="spotlight-card sp-skillkit" data-spotlight="skillkit">
           <div>
-            <span class="spotlight-tag" style="color: #7dd3fc; border-color: rgba(56,189,248,0.5);"><i class="fas fa-shield-alt"></i> Latest Release &middot; Jan 1, 2027</span>
+            <span class="spotlight-tag" ><i class="fas fa-shield-alt"></i> Latest Release &middot; Jan 1, 2027</span>
             <span class="card-badge badge-opensource" style="display:block;margin-bottom:0.6rem;background:rgba(16,185,129,0.18);color:#6ee7b7;">Open Source &middot; GitHub Marketplace Action</span>
-            <h3 class="card-title-text" style="font-size:1.25rem; color:#ffffff;">antigravity-skillkit v0.4.1: Offline Rust Scanner, SHA-256 Lockfile &amp; ML Router</h3>
-            <div class="card-meta-row" style="color:#cbd5e1;">
+            <h3 class="card-title-text" style="font-size:1.25rem;">antigravity-skillkit v0.4.1: Offline Rust Scanner, SHA-256 Lockfile &amp; ML Router</h3>
+            <div class="card-meta-row" >
               <span><i class="far fa-calendar-alt"></i> Jan 1, 2027</span>
               <span><i class="far fa-clock"></i> 11 min read</span>
             </div>
-            <p class="card-excerpt-text" style="color:#e2e8f0;">Zero-network Rust CLI (18 commands), SARIF 2.1.0, Trojan-Source CVE-2021-42574 sanitizer, 100/100 (A) self-audit, 90.7% tokens saved, 97.6% Top-3 LOO-CV, and 18 universal 80/20 skills.</p>
+            <p class="card-excerpt-text" >Zero-network Rust CLI (18 commands), SARIF 2.1.0, Trojan-Source CVE-2021-42574 sanitizer, 100/100 (A) self-audit, 90.7% tokens saved, 97.6% Top-3 LOO-CV, and 18 universal 80/20 skills.</p>
           </div>
-          <a href="./antigravity-skillkit-offline-rust-scanner-ml-router.html" class="card-action-link" style="margin-top:1rem;color:#38bdf8;font-weight:700;">Read Full Deep-Dive &rarr;</a>
+          <a href="./antigravity-skillkit-offline-rust-scanner-ml-router.html" class="card-action-link" style="margin-top:1rem;">Read Full Deep-Dive &rarr;</a>
         </div>
 
 
-        <div class="spotlight-card" style="background: linear-gradient(145deg, rgba(15, 23, 42, 0.96), rgba(30, 58, 138, 0.88)); border: 1.5px solid rgba(245, 158, 11, 0.6); box-shadow: 0 12px 32px rgba(2,132,199,0.22);">
+        <div class="spotlight-card sp-siif" data-spotlight="siif">
           <div>
-            <span class="spotlight-tag" style="color: #fbbf24; border-color: rgba(245,158,11,0.45);"><i class="fas fa-medal"></i> Latest International Honor · Dec 6, 2026</span>
+            <span class="spotlight-tag" ><i class="fas fa-medal"></i> Latest International Honor · Dec 6, 2026</span>
             <span class="card-badge badge-award" style="display:block;margin-bottom:0.6rem;">SIIF 2026 Bronze Prize · COEX Seoul</span>
-            <h3 class="card-title-text" style="font-size:1.25rem; color:#ffffff;">SIIF 2026 Bronze Prize: Leading AquaTrap-AI with Team Innovate Bangladesh</h3>
-            <div class="card-meta-row" style="color:#cbd5e1;">
+            <h3 class="card-title-text" style="font-size:1.25rem;">SIIF 2026 Bronze Prize: Leading AquaTrap-AI with Team Innovate Bangladesh</h3>
+            <div class="card-meta-row" >
               <span><i class="far fa-calendar-alt"></i> Dec 6, 2026</span>
               <span><i class="far fa-clock"></i> 10 min read</span>
             </div>
-            <p class="card-excerpt-text" style="color:#e2e8f0;">Bronze Prize (3rd prize category among 535 teams from 35 countries, KIPA Cert #20261343) for AquaTrap-AI electrocoagulation + calibrated optical AI water quantification. Covered by Prothom Alo, BSS News, JagoNews24, IPE Association &amp; SIPEAA.</p>
+            <p class="card-excerpt-text" >Bronze Prize (3rd prize category among 535 teams from 35 countries, KIPA Cert #20261343) for AquaTrap-AI electrocoagulation + calibrated optical AI water quantification. Covered by Prothom Alo, BSS News, JagoNews24, IPE Association &amp; SIPEAA.</p>
           </div>
-          <a href="./siif-2026-aquatrap-ai-bronze-medal-seoul-rudra-sarker.html" class="card-action-link" style="margin-top:1rem;color:#fbbf24;font-weight:700;">Read SIIF Story &amp; 25+ Press Links &rarr;</a>
+          <a href="./siif-2026-aquatrap-ai-bronze-medal-seoul-rudra-sarker.html" class="card-action-link" style="margin-top:1rem;">Read SIIF Story &amp; 25+ Press Links &rarr;</a>
         </div>
 
-        <div class="spotlight-card" style="background: linear-gradient(135deg, rgba(15, 23, 42, 0.95), rgba(30, 27, 75, 0.9)); border: 1.5px solid rgba(99, 102, 241, 0.45); box-shadow: 0 10px 30px rgba(0,0,0,0.4);">
+        <div class="spotlight-card sp-roadmap" data-spotlight="roadmap">
           <div>
-            <span class="spotlight-tag" style="color: #818cf8; border-color: rgba(99,102,241,0.4);"><i class="fas fa-fire"></i> Featured Career &amp; Industry Guide</span>
+            <span class="spotlight-tag" ><i class="fas fa-fire"></i> Featured Career &amp; Industry Guide</span>
             <span class="card-badge badge-tech" style="display:block;margin-bottom:0.6rem;background:rgba(56,189,248,0.15);color:#38bdf8;">Career Engineering · 1,484 Live Jobs</span>
-            <h3 class="card-title-text" style="font-size:1.25rem; color:#ffffff;">How to Become an AI Engineer in 2026: The Verified Roadmap from 1,484 Job Posts</h3>
-            <div class="card-meta-row" style="color:#cbd5e1;">
+            <h3 class="card-title-text" style="font-size:1.25rem;">How to Become an AI Engineer in 2026: The Verified Roadmap from 1,484 Job Posts</h3>
+            <div class="card-meta-row" >
               <span><i class="far fa-calendar-alt"></i> Oct 30, 2026</span>
               <span><i class="far fa-clock"></i> 8 min read</span>
             </div>
-            <p class="card-excerpt-text" style="color:#e2e8f0;">Empirical analysis of 1,484 live job postings across OpenAI, Anthropic, Databricks, Sierra, and Notion. The 6-stage roadmap, why AI agents hit 51%, and salary ladders.</p>
+            <p class="card-excerpt-text" >Empirical analysis of 1,484 live job postings across OpenAI, Anthropic, Databricks, Sierra, and Notion. The 6-stage roadmap, why AI agents hit 51%, and salary ladders.</p>
           </div>
-          <a href="./how-to-become-ai-engineer-roadmap-job-market-data.html" class="card-action-link" style="margin-top:1rem;color:#38bdf8;font-weight:700;">Read Roadmap Deep-Dive &rarr;</a>
+          <a href="./how-to-become-ai-engineer-roadmap-job-market-data.html" class="card-action-link" style="margin-top:1rem;">Read Roadmap Deep-Dive &rarr;</a>
         </div>
 
         <div class="spotlight-card spotlight-zenodo">
@@ -1456,16 +1651,18 @@
       
       <section id="sec-recent-feed" style="display:none; margin-bottom:2.5rem;" aria-label="Recent and Latest Posts">
         <div class="category-heading-wrap">
-          <h2 class="category-heading">🕒 Most Recent Publications &amp; Press Milestones <span class="category-count">(Top 8 Newest)</span></h2>
-          <p class="category-subtext">Chronologically sorted across all categories — latest awards, empirical papers, and engineering releases first.</p>
+          <div class="category-heading-left"><h2 class="category-heading">🕒 Most Recent Publications &amp; Press Milestones <span class="category-count">(Top 8 Newest)</span></h2>
+          <p class="category-subtext">Chronologically sorted across all categories — latest awards, empirical papers, and engineering releases first.</p></div>
+          <a href="#top-search-anchor" class="sec-top-link" aria-label="Back to search and filters"><i class="fas fa-arrow-up" aria-hidden="true"></i> Top &amp; Search</a>
         </div>
         <div class="blog-grid" id="recent-unified-grid"></div>
       </section>
 
       <section class="blog-category-section reveal" id="sec-media" data-cat-id="media">
         <div class="category-heading-wrap">
-          <h2 class="category-heading">🏆 Latest Highlights, Competitions &amp; Media Coverage <span class="category-count">(6)</span></h2>
-          <p class="category-subtext">Television interviews, national newspaper features, global competition journeys, and hardware retrospectives.</p>
+          <div class="category-heading-left"><h2 class="category-heading">🏆 Latest Highlights, Competitions &amp; Media Coverage <span class="category-count">(6)</span></h2>
+          <p class="category-subtext">Television interviews, national newspaper features, global competition journeys, and hardware retrospectives.</p></div>
+          <a href="#top-search-anchor" class="sec-top-link" aria-label="Back to search and filters"><i class="fas fa-arrow-up" aria-hidden="true"></i> Top &amp; Search</a>
         </div>
         <div class="blog-grid">
           <article class="blog-card" data-article-id="siif-2026-aquatrap-ai" data-cat-id="media" data-date-iso="2026-12-06" data-read-time="10">
@@ -1556,8 +1753,9 @@
 
       <section class="blog-category-section reveal" id="sec-tools" data-cat-id="tools">
         <div class="category-heading-wrap">
-          <h2 class="category-heading">🛠️ Systems, Developer Tools & Open Source <span class="category-count">(10)</span></h2>
-          <p class="category-subtext">Production CLIs, static security analyzers, network simulators, and AI benchmarking tools built for the developer community.</p>
+          <div class="category-heading-left"><h2 class="category-heading">🛠️ Systems, Developer Tools & Open Source <span class="category-count">(10)</span></h2>
+          <p class="category-subtext">Production CLIs, static security analyzers, network simulators, and AI benchmarking tools built for the developer community.</p></div>
+          <a href="#top-search-anchor" class="sec-top-link" aria-label="Back to search and filters"><i class="fas fa-arrow-up" aria-hidden="true"></i> Top &amp; Search</a>
         </div>
         <div class="blog-grid">
           <article class="blog-card" data-article-id="antigravity-skillkit-offline-r" data-cat-id="tools" data-date-iso="2027-01-01" data-read-time="11">
@@ -1704,8 +1902,9 @@
 
       <section class="blog-category-section reveal" id="sec-zenodo" data-cat-id="zenodo">
         <div class="category-heading-wrap">
-          <h2 class="category-heading">🏛️ CERN Zenodo Open Science & Software Depositions <span class="category-count">(12)</span></h2>
-          <p class="category-subtext">Flagship research software repositories permanently preserved with immutable Concept DOIs, DataCite schemas, and FAIR reproducibility standards.</p>
+          <div class="category-heading-left"><h2 class="category-heading">🏛️ CERN Zenodo Open Science & Software Depositions <span class="category-count">(12)</span></h2>
+          <p class="category-subtext">Flagship research software repositories permanently preserved with immutable Concept DOIs, DataCite schemas, and FAIR reproducibility standards.</p></div>
+          <a href="#top-search-anchor" class="sec-top-link" aria-label="Back to search and filters"><i class="fas fa-arrow-up" aria-hidden="true"></i> Top &amp; Search</a>
         </div>
         <div class="blog-grid">
           <article class="blog-card" data-article-id="zenodo-portfolio" data-cat-id="zenodo" data-date-iso="2026-08-26" data-read-time="10">
@@ -1880,8 +2079,9 @@
 
       <section class="blog-category-section reveal" id="sec-peer-reviewed" data-cat-id="peer-reviewed">
         <div class="category-heading-wrap">
-          <h2 class="category-heading">📄 Peer-Reviewed Academic Journals & Studies <span class="category-count">(3)</span></h2>
-          <p class="category-subtext">Formally published empirical studies, clinical machine learning, and control theory papers in international Q1 journals and conferences.</p>
+          <div class="category-heading-left"><h2 class="category-heading">📄 Peer-Reviewed Academic Journals & Studies <span class="category-count">(3)</span></h2>
+          <p class="category-subtext">Formally published empirical studies, clinical machine learning, and control theory papers in international Q1 journals and conferences.</p></div>
+          <a href="#top-search-anchor" class="sec-top-link" aria-label="Back to search and filters"><i class="fas fa-arrow-up" aria-hidden="true"></i> Top &amp; Search</a>
         </div>
         <div class="blog-grid">
           <article class="blog-card" data-article-id="ethnoveterinary" data-cat-id="peer-reviewed" data-date-iso="2026-08-24" data-read-time="12">
@@ -1930,8 +2130,9 @@
 
       <section class="blog-category-section reveal" id="sec-assistive" data-cat-id="assistive">
         <div class="category-heading-wrap">
-          <h2 class="category-heading">🦾 Assistive Technology, IoT & Robotics <span class="category-count">(5)</span></h2>
-          <p class="category-subtext">Hardware systems, sensor gloves, smart eyewear, and control algorithms engineered for accessibility, healthcare, and education.</p>
+          <div class="category-heading-left"><h2 class="category-heading">🦾 Assistive Technology, IoT & Robotics <span class="category-count">(5)</span></h2>
+          <p class="category-subtext">Hardware systems, sensor gloves, smart eyewear, and control algorithms engineered for accessibility, healthcare, and education.</p></div>
+          <a href="#top-search-anchor" class="sec-top-link" aria-label="Back to search and filters"><i class="fas fa-arrow-up" aria-hidden="true"></i> Top &amp; Search</a>
         </div>
         <div class="blog-grid">
           <article class="blog-card" data-article-id="sightlineai-gemini-accessibili" data-cat-id="assistive" data-date-iso="2026-10-30" data-read-time="7">
@@ -2134,8 +2335,8 @@ document.addEventListener('DOMContentLoaded', function () {
       if (!isFocusedView) spotlightGrid.classList.add('visible');
     }
     if (topicExplorer) {
-      topicExplorer.style.display = isSearching ? 'none' : 'block';
-      if (!isSearching) topicExplorer.classList.add('visible');
+      topicExplorer.style.display = (isSearching || currentFilter === 'recent') ? 'none' : 'block';
+      if (!isSearching && currentFilter !== 'recent') topicExplorer.classList.add('visible');
     }
 
     if (currentFilter === 'recent') {
