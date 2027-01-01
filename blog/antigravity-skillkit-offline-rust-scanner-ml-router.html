@@ -224,6 +224,102 @@
     [data-theme="light"] .sk-meta-bar .sk-btn { color: #0f172a !important; background: #f1f5f9 !important; border-color: #94a3b8 !important; }
     [data-theme="light"] .sk-meta-bar .sk-btn:hover { background: #e0f2fe !important; border-color: #0284c7 !important; color: #0369a1 !important; }
     [data-theme="light"] .sk-fig figcaption { color: #334155 !important; opacity: 1 !important; }
+
+    /* === Final Light-Mode Lockdown: override styles_global.css nuclear !important rules inside dark article surfaces === */
+    html[data-theme="light"] main .sk-article .sk-hero {
+      background: linear-gradient(135deg, #050b16 0%, #0d253d 48%, #064e3b 100%) !important;
+      color: #f8fafc !important;
+    }
+    html[data-theme="light"] main .sk-article .sk-hero .sk-pill,
+    html[data-theme="light"] main .sk-article .sk-hero .sk-pill i {
+      color: #7dd3fc !important;
+      background: rgba(56, 189, 248, 0.16) !important;
+      border-color: rgba(56, 189, 248, 0.55) !important;
+    }
+    html[data-theme="light"] main .sk-article .sk-hero h1 {
+      color: #ffffff !important;
+      text-shadow: none !important;
+    }
+    html[data-theme="light"] main .sk-article .sk-hero p {
+      color: #e2e8f0 !important;
+    }
+    html[data-theme="light"] main .sk-article .sk-hero p strong {
+      color: #ffffff !important;
+    }
+    html[data-theme="light"] main .sk-article .sk-hero p code {
+      color: #7dd3fc !important;
+      background: rgba(56, 189, 248, 0.18) !important;
+      border: 1px solid rgba(56, 189, 248, 0.35) !important;
+      padding: 0.1rem 0.38rem;
+      border-radius: 5px;
+    }
+    html[data-theme="light"] main .sk-article .sk-hero .sk-btn {
+      color: #f8fafc !important;
+      background: rgba(15, 23, 42, 0.78) !important;
+      border-color: rgba(148, 163, 184, 0.45) !important;
+    }
+    html[data-theme="light"] main .sk-article .sk-hero .sk-btn-primary,
+    .sk-btn-primary {
+      background: linear-gradient(90deg, #0369a1, #0f766e) !important;
+      border-color: transparent !important;
+      color: #ffffff !important;
+    }
+    html[data-theme="light"] main .sk-article .sk-card-box {
+      background: linear-gradient(145deg, #071120, #0f2540) !important;
+      color: #e2e8f0 !important;
+    }
+    html[data-theme="light"] main .sk-article .sk-card-box p {
+      color: #e2e8f0 !important;
+    }
+    html[data-theme="light"] main .sk-article .sk-card-box p:first-child {
+      color: #7dd3fc !important;
+    }
+    html[data-theme="light"] main .sk-article .sk-card-box code {
+      color: #7dd3fc !important;
+      background: rgba(56, 189, 248, 0.18) !important;
+      border: 1px solid rgba(56, 189, 248, 0.35) !important;
+      padding: 0.1rem 0.38rem;
+      border-radius: 5px;
+    }
+    html[data-theme="light"] main .sk-article .sk-card-box a,
+    html[data-theme="light"] main .sk-article .sk-card-box a i {
+      color: #7dd3fc !important;
+    }
+    html[data-theme="light"] main .sk-article .sk-card-box a:hover {
+      color: #bae6fd !important;
+      text-decoration: underline !important;
+    }
+    /* Lift remaining light-mode inline code (h2, h3, figcaption, summary) & standard links above WCAG AA */
+    html[data-theme="light"] main .sk-article h2 code,
+    html[data-theme="light"] main .sk-article h3 code,
+    html[data-theme="light"] main .sk-article figcaption code,
+    html[data-theme="light"] main .sk-article summary code,
+    html[data-theme="light"] main .sk-article nav code {
+      color: #0369a1 !important;
+      background: #e0f2fe !important;
+      padding: 0.1rem 0.35rem;
+      border-radius: 5px;
+      font-weight: 600;
+    }
+    html[data-theme="light"] main .sk-article a:not(.sk-btn):not(.back-to-gallery):not(.card-link) {
+      color: #0369a1 !important;
+    }
+    html[data-theme="light"] main .sk-article a:not(.sk-btn):not(.back-to-gallery):hover {
+      color: #0c4a6e !important;
+    }
+    html[data-theme="light"] main .sk-article .sk-card-box a {
+      color: #7dd3fc !important;
+    }
+    html[data-theme="light"] main .sk-article .sk-kpi .v { color: #38bdf8 !important; }
+    html[data-theme="light"] main .sk-article .sk-kpi .v.g { color: #34d399 !important; }
+    html[data-theme="light"] main .sk-article .sk-kpi .v.t { color: #22d3ee !important; }
+    html[data-theme="light"] main .sk-article .sk-kpi .v.a { color: #fbbf24 !important; }
+    html[data-theme="light"] main .sk-article .sk-kpi .l { color: #cbd5e1 !important; }
+    html[data-theme="light"] a.skip-link:focus,
+    html[data-theme="light"] a.skip-link { color: #0369a1 !important; background: #ffffff !important; }
+    /* Dark-mode symmetry safety for dark hero/card-box links & pill */
+    html[data-theme="dark"] main .sk-article .sk-card-box p:first-child { color: #7dd3fc !important; }
+    html[data-theme="dark"] main .sk-article .sk-card-box a { color: #7dd3fc !important; }
   </style>
 </head>
 <body>
